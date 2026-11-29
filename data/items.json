@@ -1,82 +1,62 @@
 {
- "generated_at": "2026-11-28T21:44:52.997147-06:00",
+ "generated_at": "2026-11-29T13:14:20.452485-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-11-28T21:44:52.997147-06:00",
+   "last_success_at": "2026-11-29T13:14:20.452485-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cha",
-   "last_success_at": "2026-11-28T21:44:52.997147-06:00",
+   "last_success_at": "2026-11-29T13:14:20.452485-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-11-28T12:57:42.656719-06:00",
-   "status": "error",
-   "message": "FetchError: None https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-11-14+00%3A00%3A00&end_date=2027-01-27+23%3A59%3A59&per_page=50&page=1 invalid JSON: Expecting value: line 1 column 1 (char 0)"
+   "last_success_at": "2026-11-29T13:14:20.452485-06:00",
+   "status": "ok",
+   "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-11-28T21:44:52.997147-06:00",
+   "last_success_at": "2026-11-29T13:14:20.452485-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-11-28T21:44:52.997147-06:00",
+   "last_success_at": "2026-11-29T13:14:20.452485-06:00",
    "status": "stale",
    "message": "elms:5C971227-8CD4-F111-A05C-001DD80FDA55: 7 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-11-28T21:44:52.997147-06:00",
+   "last_success_at": "2026-11-29T13:14:20.452485-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-11-28T21:44:52.997147-06:00",
+   "last_success_at": "2026-11-29T13:14:20.452485-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-11-28T21:44:52.997147-06:00",
+   "last_success_at": "2026-11-29T13:14:20.452485-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-11-28T21:44:52.997147-06:00",
-   "status": "stale",
-   "message": "watch page clihtf-quarterly looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-annual looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-landlord looks like a stub (only 58 chars of text); snapshot kept, no notices"
+   "last_success_at": "2026-11-29T13:14:20.452485-06:00",
+   "status": "ok",
+   "message": ""
   }
  ],
  "meetings": [
-  {
-   "id": "cpc:2026-10-15",
-   "source_id": "cpc",
-   "body": "Chicago Plan Commission",
-   "body_id": "cpc",
-   "jurisdiction": "chicago",
-   "start": "2026-10-15T10:00:00-05:00",
-   "time_known": false,
-   "status": "held",
-   "location": null,
-   "agenda_url": "https://www.chicago.gov/content/city/en/depts/dcd/supp_info/chicago_plan_commission/October_2026_Plan_Commission_Hearing.html",
-   "video_url": null,
-   "minutes_url": null,
-   "detail_url": "https://www.chicago.gov/content/city/en/depts/dcd/supp_info/chicago_plan_commission/October_2026_Plan_Commission_Hearing.html",
-   "needs_ai_extraction": false,
-   "item_count_total": 3,
-   "item_count_relevant": 2,
-   "first_seen_at": "2026-10-14T09:54:55.014387-05:00",
-   "last_changed_at": "2026-10-15T10:36:19.137772-05:00"
-  },
   {
    "id": "ihda:ihda-board:2026-10-16",
    "source_id": "ihda",
@@ -539,205 +519,6 @@
   }
  ],
  "items": [
-  {
-   "id": "cpc:2026-10-15#1133-w-kinzie-st",
-   "meeting_id": "cpc:2026-10-15",
-   "source_ref": "1133 W. Kinzie St.",
-   "title": "A proposed Planned Development, submitted by MKR Owner LLC for the property generally located at 1133 W. Kinzie Street . The Applicant requests a rezoning of the subject property from M2-3 to DX-5 to construct a 5-story, 59’-11” residential building with a maximum number of 110 dwelling units, 33 car parking spaces and a maximum FAR of 5.",
-   "attachments": [
-    {
-     "label": "PD Application",
-     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/10_2026/1133_W_Kinzie_St_PD_As_Filed_Application.pdf"
-    },
-    {
-     "label": "Presentation",
-     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/10_2026/1133_W_Kinzie_St_PD_CPC_Presentation.pdf"
-    },
-    {
-     "label": "Public Comments",
-     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/10_2026/Written_Comments/1133_W_Kinzie_Comments_ALL.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "structured",
-   "geography_hint": {
-    "address": "1133 W. Kinzie St.",
-    "ward": 27,
-    "community_area": "Near West Side"
-   },
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": true,
-    "relevance_reason": "A planned development rezoning would allow a new 110-unit residential building on a site now zoned for manufacturing.",
-    "summary": "MKR Owner LLC requests a Planned Development rezoning of 1133 W. Kinzie St. from M2-3 to DX-5 to build a 5-story residential building with up to 110 dwelling units and 33 parking spaces.",
-    "categories": [
-     {
-      "id": "ahpaa",
-      "via": "body",
-      "detail": "Chicago Plan Commission"
-     }
-    ],
-    "geography": {
-     "address": "1133 W. Kinzie St.",
-     "ward": 27,
-     "community_area": "Near West Side"
-    },
-    "entities": [
-     "MKR Owner LLC"
-    ],
-    "figures": {
-     "units": 110,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [
-     "M2-3"
-    ],
-    "zoning_to": "DX-5",
-    "important": null,
-    "source_quality": "partial",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "133bc302ffb0bd84",
-    "overridden": false
-   },
-   "first_seen_at": "2026-10-14T09:54:55.014387-05:00",
-   "last_changed_at": "2026-10-14T20:29:16.698038-05:00"
-  },
-  {
-   "id": "cpc:2026-10-15#3700-3846-n-seminary-ave",
-   "meeting_id": "cpc:2026-10-15",
-   "source_ref": "3700-3846 N. Seminary Ave.",
-   "title": "A proposed amendment to Institutional Planned Development 108, submitted by Chicago Realty Ventures, LLC, for the property generally located at 3700-3846 N Seminary Avenue, 1100-1156 W Grace Street, and 3801-3851 N Racine Avenue . The applicant proposes amending Planned Development 108 to extend the boundaries of the Planned Development and establish three subareas. The existing surface parking lot in Subarea A is proposed to include up to 800 parking stalls as previously granted via minor change on March 4, 2014. No changes are proposed to Subarea B, which contains an existing public park. Subarea C will include an existing surface parking lot with up to 103 parking spaces. The proposed maximum Floor Area Ratio (FAR) of all subareas is 1.2.",
-   "attachments": [
-    {
-     "label": "PD Amendment Application",
-     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/10_2026/Full_App_Packet_As_Filed.pdf"
-    },
-    {
-     "label": "Presentation",
-     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/10_2026/PD_108_CPC_Presentation_V2_Upload.pdf"
-    },
-    {
-     "label": "Public Comments",
-     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/10_2026/Written_Comments/10.15.2026_PD_108_Written_Comments_ALL.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "structured",
-   "geography_hint": {
-    "address": "3700-3846 N. Seminary Ave.",
-    "ward": 44,
-    "community_area": "Lake View"
-   },
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": false,
-    "relevance_reason": "The amendment concerns parking lots and a park within an institutional planned development, with no residential units or housing regulation described.",
-    "summary": "Chicago Realty Ventures, LLC proposes amending Institutional Planned Development 108 at 3700-3846 N Seminary Ave to extend its boundaries and create three subareas, covering surface parking (up to 800 and 103 spaces) and an existing park, with a maximum FAR of 1.2.",
-    "categories": [
-     {
-      "id": "ahpaa",
-      "via": "body",
-      "detail": "Chicago Plan Commission"
-     }
-    ],
-    "geography": {
-     "address": "3700-3846 N. Seminary Ave.",
-     "ward": 44,
-     "community_area": "Lake View"
-    },
-    "entities": [
-     "Chicago Realty Ventures, LLC"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [
-     "Institutional Planned Development 108"
-    ],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "partial",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "26c962f4057df1d7",
-    "overridden": false
-   },
-   "first_seen_at": "2026-10-14T09:54:55.014387-05:00",
-   "last_changed_at": "2026-10-14T20:29:16.698038-05:00"
-  },
-  {
-   "id": "cpc:2026-10-15#item-3",
-   "meeting_id": "cpc:2026-10-15",
-   "source_ref": "Item 3",
-   "title": "A resolution seeking the adoption of the South Chicago Land Use Framework plan. This planning effort led by DPD establishes a framework for future land use recommendations in the South Chicago community area in the 7 th and 10 th wards. It evaluated land use, zoning, community priorities, and redevelopment opportunities in South Chicago, informed by a public engagement process and review of community-led planning initiatives. The recommendations of the land use framework will serve as a planning tool to support strengthening residential areas, foster thriving commercial corridors, and open spaces, and achieve other local priorities",
-   "attachments": [
-    {
-     "label": "South Chicago Land Use Framework Plan (Informational webpage)",
-     "url": "https://www.chicago.gov/city/en/depts/dcd/supp_info/south-chicago-land-use-framework-plan.html"
-    },
-    {
-     "label": "Plan Draft Report",
-     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/10_2026/South_Chicago_Land_Use_Framework_Draft_SinglePage.pdf"
-    },
-    {
-     "label": "Presentation",
-     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/10_2026/2026.10.15_CPC_South_Chicago_Land_Use_Framework.pdf"
-    },
-    {
-     "label": "Public Comments",
-     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/10_2026/Written_Comments/10.15.2026_South_Chicago_Framework_Written_Comments_ALL.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "structured",
-   "geography_hint": {
-    "address": null,
-    "ward": 10,
-    "community_area": null
-   },
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": true,
-    "relevance_reason": "The land use framework is a DPD planning tool guiding future zoning and land use recommendations, including strengthening residential areas, in South Chicago.",
-    "summary": "The Plan Commission is asked to adopt the South Chicago Land Use Framework, a DPD-led plan for the 7th and 10th wards. It evaluates land use, zoning, and redevelopment opportunities and recommends strategies to strengthen residential areas, commercial corridors, and open spaces.",
-    "categories": [
-     {
-      "id": "ahpaa",
-      "via": "body",
-      "detail": "Chicago Plan Commission"
-     }
-    ],
-    "geography": {
-     "address": null,
-     "ward": 10,
-     "community_area": null
-    },
-    "entities": [
-     "Chicago Plan Commission",
-     "DPD",
-     "Department of Planning and Development"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "partial",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "03ac2135b3ee19c7",
-    "overridden": false
-   },
-   "first_seen_at": "2026-10-14T09:54:55.014387-05:00",
-   "last_changed_at": "2026-10-14T20:29:16.698038-05:00"
-  },
   {
    "id": "ihda:ihda-board:2026-10-16#resolution-authorizing-agreement-with-mythics-inc-for-business-process-c-c706ea5",
    "meeting_id": "ihda:ihda-board:2026-10-16",
@@ -11671,7 +11452,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWXs2DV81fYpHysGBpzb'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [
      {
@@ -11719,7 +11500,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWXs2dnNjoNjswZVc2Yh'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [
      {
@@ -11767,7 +11548,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWXs2uupmPA7Z7yFL17t'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [
      {
@@ -11815,7 +11596,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChWXs3C2YNvyJSLPKZJ3n'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [
      {
