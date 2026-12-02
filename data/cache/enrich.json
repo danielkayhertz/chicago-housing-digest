@@ -752,39 +752,8 @@
   "zoning_to": null
  },
  "cpc:2026-11-19#2800-n-sheridan-rd-2": {
-  "amount": null,
-  "amount_kind": null,
-  "categories": [
-   {
-    "detail": "Chicago Plan Commission",
-    "id": "ahpaa",
-    "via": "body"
-   }
-  ],
-  "content_hash": "075e0e7762686e2a",
-  "entities": [
-   "2800 Sheridan Land LLC",
-   "Elks National Memorial"
-  ],
-  "figures": {
-   "affordable_units": null,
-   "units": 345
-  },
-  "geography": {
-   "address": "2800 N. Sheridan Rd.",
-   "community_area": "Lake View",
-   "ward": 44
-  },
-  "housing_relevant": true,
-  "important": null,
-  "model": "claude-sonnet-5-5",
-  "overridden": false,
-  "relevance_reason": "A residential business planned development would allow up to 345 dwelling units in a new 28-story mixed-use building on the lakefront.",
-  "source_quality": "partial",
-  "status": "ok",
-  "summary": "2800 Sheridan Land LLC seeks Lakefront Protection Ordinance approval and a Residential Business Planned Development for 2800 N. Sheridan Road. Sub-Area A would have a 28-story mixed-use building with up to 345 dwelling units, retail and fitness space; the Elks National Memorial would become Sub-Area B.",
-  "zoning_from": [],
-  "zoning_to": "Residential Business Planned Development"
+  "content_hash": "dd7e4db5d3cc1eec",
+  "failed_attempts": 1
  },
  "cpc:2026-11-19#2800-n-sheridan-road": {
   "amount": null,
@@ -1077,8 +1046,8 @@
   "failed_attempts": 3
  },
  "cpc:2026-12-17#822-w-wilson-ave": {
-  "content_hash": "53d5c912d1308b0a",
-  "failed_attempts": 3
+  "content_hash": "72d4804ce7d7f5a9",
+  "failed_attempts": 1
  },
  "cpc:2026-12-17#item-4": {
   "content_hash": "0aa36ebffce95946",

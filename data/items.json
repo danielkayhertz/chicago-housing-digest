@@ -1,59 +1,59 @@
 {
- "generated_at": "2026-11-30T18:05:16.797503-06:00",
+ "generated_at": "2026-12-02T03:00:49.106500-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-11-30T18:05:16.797503-06:00",
+   "last_success_at": "2026-12-02T03:00:49.106500-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cha",
-   "last_success_at": "2026-11-30T18:05:16.797503-06:00",
+   "last_success_at": "2026-12-02T03:00:49.106500-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-11-29T22:14:28.417072-06:00",
-   "status": "error",
-   "message": "FetchError: None https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-11-16+00%3A00%3A00&end_date=2027-01-29+23%3A59%3A59&per_page=50&page=1 invalid JSON: Expecting value: line 1 column 1 (char 0)"
+   "last_success_at": "2026-12-02T03:00:49.106500-06:00",
+   "status": "ok",
+   "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-11-30T18:05:16.797503-06:00",
+   "last_success_at": "2026-12-02T03:00:49.106500-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-11-30T18:05:16.797503-06:00",
+   "last_success_at": "2026-12-02T03:00:49.106500-06:00",
    "status": "stale",
    "message": "elms:5C971227-8CD4-F111-A05C-001DD80FDA55: 7 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
    "last_success_at": "2026-11-30T18:05:16.797503-06:00",
-   "status": "ok",
-   "message": ""
+   "status": "error",
+   "message": "ImplausibleResult: 0 meetings in window, expected at least 1"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-11-30T18:05:16.797503-06:00",
+   "last_success_at": "2026-12-02T03:00:49.106500-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-11-30T18:05:16.797503-06:00",
+   "last_success_at": "2026-12-02T03:00:49.106500-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-11-30T18:05:16.797503-06:00",
-   "status": "stale",
-   "message": "watch page clihtf-quarterly looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-annual looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-landlord looks like a stub (only 58 chars of text); snapshot kept, no notices"
+   "last_success_at": "2026-12-02T03:00:49.106500-06:00",
+   "status": "ok",
+   "message": ""
   }
  ],
  "meetings": [
@@ -5787,9 +5787,9 @@
    "last_changed_at": "2026-11-18T13:24:37.488660-06:00"
   },
   {
-   "id": "cpc:2026-11-19#2800-n-sheridan-road",
+   "id": "cpc:2026-11-19#2800-n-sheridan-rd",
    "meeting_id": "cpc:2026-11-19",
-   "source_ref": "2800 N. Sheridan Road",
+   "source_ref": "2800 N. Sheridan Rd.",
    "title": "A proposed amendment to Planned Development No. 1019 submitted by 2800 Sheridan Land LLC, for the redevelopment of the property generally located at 2800 N. Sheridan Road . The properties that are the subject of the application are 2800-2844 N. Sheridan Road/331-359 W. Surf Street/2824-2844 N. Commonwealth Avenue and 2819-2937 N. Commonwealth Avenue/301-323 W. Oakdale Avenue/2820-2936 N. Lake Shore Drive and 400-418 W. Diversey Parkway. The Applicant proposes to remove Sub-Area 3 from the existing Planned Development No. 1019.",
    "attachments": [
     {
@@ -5804,15 +5804,15 @@
    "outcome": null,
    "extraction": "structured",
    "geography_hint": {
-    "address": "2800 N. Sheridan Road",
+    "address": "2800 N. Sheridan Rd.",
     "ward": 44,
     "community_area": "Lake View"
    },
    "enrichment": {
     "status": "ok",
     "housing_relevant": true,
-    "relevance_reason": "An amendment to a residential-area Planned Development changes the boundaries of an existing PD that governs redevelopment of properties along Sheridan Road, Commonwealth Avenue and Lake Shore Drive.",
-    "summary": "2800 Sheridan Land LLC proposes to amend Planned Development No. 1019 by removing Sub-Area 3 from the PD. The site is generally located at 2800 N. Sheridan Road.",
+    "relevance_reason": "Amending a planned development covering residential properties along Sheridan Road, Commonwealth Avenue and Lake Shore Drive bears on zoning and land use for existing homes.",
+    "summary": "2800 Sheridan Land LLC proposes to amend Planned Development No. 1019 for property at 2800 N. Sheridan Road by removing Sub-Area 3 from the existing planned development.",
     "categories": [
      {
       "id": "ahpaa",
@@ -5821,7 +5821,7 @@
      }
     ],
     "geography": {
-     "address": "2800 N. Sheridan Road",
+     "address": "2800 N. Sheridan Rd.",
      "ward": 44,
      "community_area": "Lake View"
     },
@@ -5844,13 +5844,13 @@
     "content_hash": "fc87a5d309e93c8c",
     "overridden": false
    },
-   "first_seen_at": "2026-11-18T13:24:37.488660-06:00",
-   "last_changed_at": "2026-11-18T13:24:37.488660-06:00"
+   "first_seen_at": "2026-12-02T03:00:49.106500-06:00",
+   "last_changed_at": "2026-12-02T03:00:49.106500-06:00"
   },
   {
-   "id": "cpc:2026-11-19#2800-n-sheridan-road-2",
+   "id": "cpc:2026-11-19#2800-n-sheridan-rd-2",
    "meeting_id": "cpc:2026-11-19",
-   "source_ref": "2800 N. Sheridan Road",
+   "source_ref": "2800 N. Sheridan Rd.",
    "title": "A proposed Lakefront Protection Ordinance Application No. 805 and a proposed Residential Business Planned Development Application submitted by 2800 Sheridan Land LLC, for the redevelopment of the property generally located at 2800 N. Sheridan Road. The properties that are the subject of these applications are 2800-2828 N. Sheridan Road/400-418 W. Diversey Parkway and 2714-2750 N. Lakeview Avenue/401-419 W. Diversey Parkway. The new Planned Development is comprised of two sub-areas in abutting Wards with the property generally located at 2800 N. Sheridan Road to become Sub-Area A of the new Planned Development and incorporating the historic Elks National Memorial into the new Planned Development as Sub-Area B (43rd Ward). Sub-Area A is proposed to be improved with a 28-story mixed-use residential building containing 10,000 square feet of retail space, 50,000 square feet of fitness club space, 301 accessory car parking spaces and 345 bike parking spaces. The maximum number of dwelling units will be 345 and a maximum FAR of 5.0.",
    "attachments": [
     {
@@ -5873,15 +5873,15 @@
    "outcome": null,
    "extraction": "structured",
    "geography_hint": {
-    "address": "2800 N. Sheridan Road",
+    "address": "2800 N. Sheridan Rd.",
     "ward": 44,
     "community_area": null
    },
    "enrichment": {
-    "status": "ok",
-    "housing_relevant": true,
-    "relevance_reason": "The Residential Business Planned Development would allow a 28-story mixed-use building with up to 345 dwelling units.",
-    "summary": "2800 Sheridan Land LLC seeks Lakefront Protection Ordinance approval and a Residential Business Planned Development at 2800 N. Sheridan Road. Sub-Area A would have a 28-story mixed-use building with up to 345 dwelling units, retail, and a fitness club. The historic Elks National Memorial would be added as Sub-Area B.",
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChcdJGodhuBSjYKU7eg6C'}",
+    "summary": "",
     "categories": [
      {
       "id": "ahpaa",
@@ -5890,29 +5890,27 @@
      }
     ],
     "geography": {
-     "address": "2800 N. Sheridan Road",
+     "address": "2800 N. Sheridan Rd.",
      "ward": 44,
-     "community_area": "Lake View"
+     "community_area": null
     },
-    "entities": [
-     "2800 Sheridan Land LLC"
-    ],
+    "entities": [],
     "figures": {
-     "units": 345,
+     "units": null,
      "affordable_units": null
     },
     "amount": null,
     "amount_kind": null,
     "zoning_from": [],
-    "zoning_to": "Residential Business Planned Development",
+    "zoning_to": null,
     "important": null,
-    "source_quality": "partial",
+    "source_quality": "none",
     "model": "claude-sonnet-5-5",
     "content_hash": "dd7e4db5d3cc1eec",
     "overridden": false
    },
-   "first_seen_at": "2026-11-18T13:24:37.488660-06:00",
-   "last_changed_at": "2026-11-18T13:24:37.488660-06:00"
+   "first_seen_at": "2026-12-02T03:00:49.106500-06:00",
+   "last_changed_at": "2026-12-02T03:00:49.106500-06:00"
   },
   {
    "id": "cpc:2026-11-19#370-e-garfield-blvd",
@@ -10155,7 +10153,12 @@
    "meeting_id": "cpc:2026-12-17",
    "source_ref": "822 W. Wilson Ave.",
    "title": "A proposed Lakefront Protection Ordinance No. 811, submitted by Tapestry 360 Health, for the property generally located at 822 W. Wilson Avenue. The Applicant proposes to renovate an existing warehouse and construct a new 2-story, 15,895 square foot health center building in Subarea C of Planned Development No. 37 which has a maximum floor-area ratio of 6.0. No increase in FAR is being requested.",
-   "attachments": [],
+   "attachments": [
+    {
+     "label": "LPO Application",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/822_W_Wilson_Ave_Lakefront_Protection_Application_PD_37_As-FIled.pdf"
+    }
+   ],
    "outcome": null,
    "extraction": "structured",
    "geography_hint": {
@@ -10166,7 +10169,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChcdJMKyyVvM8yQQNFw3j'}",
     "summary": "",
     "categories": [
      {
@@ -10192,11 +10195,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "53d5c912d1308b0a",
+    "content_hash": "72d4804ce7d7f5a9",
     "overridden": false
    },
    "first_seen_at": "2026-11-27T22:44:50.306819-06:00",
-   "last_changed_at": "2026-11-27T22:44:50.306819-06:00"
+   "last_changed_at": "2026-12-02T03:00:49.106500-06:00"
   },
   {
    "id": "cpc:2026-12-17#1229-w-concord-pl",
@@ -11514,6 +11517,16 @@
    "type": "meeting_cancelled",
    "ref_id": "cdc:2026-12-08",
    "at": "2026-11-30T18:05:16.797503-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "cpc:2026-11-19#2800-n-sheridan-rd",
+   "at": "2026-12-02T03:00:49.106500-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "cpc:2026-11-19#2800-n-sheridan-rd-2",
+   "at": "2026-12-02T03:00:49.106500-06:00"
   }
  ]
 }
