@@ -753,7 +753,7 @@
  },
  "cpc:2026-11-19#2800-n-sheridan-rd-2": {
   "content_hash": "dd7e4db5d3cc1eec",
-  "failed_attempts": 1
+  "failed_attempts": 2
  },
  "cpc:2026-11-19#2800-n-sheridan-road": {
   "amount": null,
@@ -1047,7 +1047,7 @@
  },
  "cpc:2026-12-17#822-w-wilson-ave": {
   "content_hash": "72d4804ce7d7f5a9",
-  "failed_attempts": 1
+  "failed_attempts": 2
  },
  "cpc:2026-12-17#item-4": {
   "content_hash": "0aa36ebffce95946",
@@ -3396,8 +3396,8 @@
   "zoning_to": null
  },
  "elms:5C971227-8CD4-F111-A05C-001DD80FDA55#SO2026-0027231": {
-  "content_hash": "66b75becff10469e",
-  "failed_attempts": 3
+  "content_hash": "ebcb97563fc84da9",
+  "failed_attempts": 1
  },
  "elms:63DD2BFA-6DBE-F111-AAAE-001DD80B58E5#O2026-0026950": {
   "amount": null,
