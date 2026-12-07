@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T13:16:33.056094-06:00",
+ "generated_at": "2026-12-06T22:16:17.046508-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-06T13:16:33.056094-06:00",
+   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
    "status": "ok",
    "message": ""
   },
@@ -15,43 +15,43 @@
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-06T13:16:33.056094-06:00",
+   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-06T13:16:33.056094-06:00",
+   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-06T13:16:33.056094-06:00",
+   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
    "status": "stale",
    "message": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped; elms:5C971227-8CD4-F111-A05C-001DD80FDA55: 7 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-06T13:16:33.056094-06:00",
+   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-06T13:16:33.056094-06:00",
+   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-06T13:16:33.056094-06:00",
+   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-06T13:16:33.056094-06:00",
+   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
    "status": "ok",
    "message": ""
   }
