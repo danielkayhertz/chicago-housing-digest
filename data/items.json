@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T22:16:17.046508-06:00",
+ "generated_at": "2026-12-07T18:31:30.539227-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
+   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
    "status": "ok",
    "message": ""
   },
@@ -11,47 +11,47 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 500 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-11-22%27+and+EventDate+le+datetime%272027-02-04%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-11-23%27+and+EventDate+le+datetime%272027-02-05%27"
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
+   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
+   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
+   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
    "status": "stale",
    "message": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped; elms:5C971227-8CD4-F111-A05C-001DD80FDA55: 7 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
+   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
+   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
+   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-06T22:16:17.046508-06:00",
+   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
    "status": "ok",
    "message": ""
   }
@@ -349,13 +349,13 @@
    "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
    "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/987d964b-1c7b-4f6d-86f7-4c2d18f4ad67.pdf",
    "video_url": "https://vimeo.com/manage/videos/1248101727",
-   "minutes_url": null,
+   "minutes_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/3bd2ef5f-54e5-4092-bfee-83681ac5f403.pdf",
    "detail_url": null,
    "needs_ai_extraction": false,
    "item_count_total": 1,
    "item_count_relevant": 1,
    "first_seen_at": "2026-10-30T16:30:42.099549-05:00",
-   "last_changed_at": "2026-11-30T18:05:16.797503-06:00"
+   "last_changed_at": "2026-12-07T18:31:30.539227-06:00"
   },
   {
    "id": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5",
@@ -365,17 +365,17 @@
    "jurisdiction": "chicago",
    "start": "2026-12-07T10:00:00-06:00",
    "time_known": true,
-   "status": "scheduled",
+   "status": "held",
    "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
    "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/85b833f6-e31f-4eba-a6ce-3bc3c76aecc4.pdf",
-   "video_url": null,
-   "minutes_url": null,
+   "video_url": "https://vimeo.com/manage/videos/1252103597",
+   "minutes_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/c00cce38-d266-433c-bc2b-29fa1099a8c2.pdf",
    "detail_url": null,
    "needs_ai_extraction": false,
    "item_count_total": 1,
    "item_count_relevant": 1,
    "first_seen_at": "2026-11-13T12:31:51.122734-06:00",
-   "last_changed_at": "2026-12-04T03:09:52.724791-06:00"
+   "last_changed_at": "2026-12-07T18:31:30.539227-06:00"
   },
   {
    "id": "clihtf:10000840",
@@ -11423,19 +11423,60 @@
    },
    "first_seen_at": "2026-11-13T21:15:53.265444-06:00",
    "last_changed_at": "2026-11-13T21:15:53.265444-06:00"
+  },
+  {
+   "id": "watch:doh-qap:9d70c64b4395",
+   "source_id": "watch",
+   "body": "Chicago Department of Housing",
+   "kind": "page_change",
+   "title": "DOH Qualified Allocation Plan page updated",
+   "url": "https://www.chicago.gov/city/en/depts/doh/supp_info/2025-qualified-allocation-plan.html",
+   "detail": "City Letters of Support for 2027 IHDA Applications\nThe Chicago Department of Housing (DOH) is accepting requests for City letters of support and, where applicable, related City financing for projects applying to the Illinois Housing Development Authority (IHDA). This intake is limited to projects seeking a City letter of support for one of the following 2027 IHDA programs.\nCompetitive 9% Low-Income Housing Tax Credit (LIHTC)\nTax-exempt bonds and 4% LIHTC\nPermanent Supportive Housing (PSH)\nKey dates\nAction\nDeadline\nRequest access to a project-specific Procorem Work Center\nFriday, December 18, 2026, at 5:00 p.m. Central Time\nUpload a complete submission to the Work Center\nMonday, December 21, 2026, at 5:00 p.m. Central Time\nDOH communicates decisions\nFriday, February 5, 2027\n1. Request a Procorem Work Center\nEmail your request to\ndohppa@cityofchicago.org\nusing the subject line\n“2027 IHDA Letter of Support – Procorem Work Center Request – [Project Name].”\nDOH will decline requests received after the December 18 deadline or sent to another City email address.\nInclude the following in your request.\nProject name and address\nSponsor name and primary contact’s name and email address\nIHDA program and Preliminary Project Assessment (PPA) determination or current status\nIntended IHDA application cycle, for bond proposals\nCity funding sources and the amount requested from each, if applicable\nNames and email addresses of all development team members who need Work Center access\nDOH will set up a Work Center for your project. Include everyone who needs access in your initial request. Access is limited to the users identified when the Work Center is established.\n2. Upload your submission\nDOH will consider only complete submissions uploaded to the project-specific Procorem Work Center by the December 21 deadline. After the deadline, Work Center access will become read-only. DOH will decline further submissions or updates through Procorem, by email, or by physical delivery.\nPSH spons",
+   "new_link": false,
+   "posted_at": "2026-12-07T18:31:30.539227-06:00",
+   "deadline": null,
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChoKKtSxmSABoLzrz9kK2'}",
+    "summary": "",
+    "categories": [
+     {
+      "id": "state-agenda",
+      "via": "keyword",
+      "detail": "IHDA"
+     },
+     {
+      "id": "housing-agenda",
+      "via": "keyword",
+      "detail": "Department of Housing"
+     }
+    ],
+    "geography": {
+     "address": null,
+     "ward": null,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "9411f498204b9f4f",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-07T18:31:30.539227-06:00",
+   "last_changed_at": "2026-12-07T18:31:30.539227-06:00"
   }
  ],
  "events": [
-  {
-   "type": "meeting_rescheduled",
-   "ref_id": "ihda:ihda-board:2026-10-16",
-   "at": "2026-11-23T16:39:12.057085-06:00"
-  },
-  {
-   "type": "meeting_rescheduled",
-   "ref_id": "ihda:ihda-finance-committee:2026-10-16",
-   "at": "2026-11-23T16:39:12.057085-06:00"
-  },
   {
    "type": "agenda_posted",
    "ref_id": "elms:5C971227-8CD4-F111-A05C-001DD80FDA55",
@@ -11505,6 +11546,11 @@
    "type": "item_added",
    "ref_id": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5#SO2026-0026039",
    "at": "2026-12-04T03:09:52.724791-06:00"
+  },
+  {
+   "type": "notice_new",
+   "ref_id": "watch:doh-qap:9d70c64b4395",
+   "at": "2026-12-07T18:31:30.539227-06:00"
   }
  ]
 }

@@ -10315,5 +10315,9 @@
   "summary": "The Department of Housing is asking City Council to amend a TIF redevelopment agreement, raising assistance from $14 million to up to $16.7 million for the first phase of Oak and Larrabee. The building would have 78 mixed-income rental units, 54 of them affordable, on CHA-owned land.",
   "zoning_from": [],
   "zoning_to": null
+ },
+ "watch:doh-qap:9d70c64b4395": {
+  "content_hash": "9411f498204b9f4f",
+  "failed_attempts": 1
  }
 }
