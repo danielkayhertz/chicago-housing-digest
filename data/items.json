@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T18:31:30.539227-06:00",
+ "generated_at": "2026-12-08T16:24:28.720676-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
+   "last_success_at": "2026-12-08T16:24:28.720676-06:00",
    "status": "ok",
    "message": ""
   },
@@ -11,47 +11,47 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-11-23%27+and+EventDate+le+datetime%272027-02-05%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-11-24%27+and+EventDate+le+datetime%272027-02-06%27"
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
+   "last_success_at": "2026-12-08T16:24:28.720676-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
+   "last_success_at": "2026-12-08T16:24:28.720676-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
+   "last_success_at": "2026-12-08T16:24:28.720676-06:00",
    "status": "stale",
    "message": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped; elms:5C971227-8CD4-F111-A05C-001DD80FDA55: 7 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
-   "status": "ok",
-   "message": ""
+   "last_success_at": "2026-12-08T16:24:28.720676-06:00",
+   "status": "stale",
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda has no text layer"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
+   "last_success_at": "2026-12-08T16:24:28.720676-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
+   "last_success_at": "2026-12-08T16:24:28.720676-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-07T18:31:30.539227-06:00",
+   "last_success_at": "2026-12-08T16:24:28.720676-06:00",
    "status": "ok",
    "message": ""
   }
@@ -385,7 +385,7 @@
    "jurisdiction": "chicago",
    "start": "2026-12-08T08:30:00-06:00",
    "time_known": true,
-   "status": "scheduled",
+   "status": "held",
    "location": null,
    "agenda_url": "https://clihtf.org/event/board-meeting-11/2026-12-08/",
    "video_url": null,
@@ -395,7 +395,7 @@
    "item_count_total": 0,
    "item_count_relevant": 0,
    "first_seen_at": "2026-10-14T09:54:55.014387-05:00",
-   "last_changed_at": "2026-10-14T09:54:55.014387-05:00"
+   "last_changed_at": "2026-12-08T16:24:28.720676-06:00"
   },
   {
    "id": "cdc:2026-12-08",
@@ -427,7 +427,7 @@
    "time_known": true,
    "status": "scheduled",
    "location": "201A, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
-   "agenda_url": null,
+   "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/d163db6b-e8ec-4c86-a4a6-96e993f54198.pdf",
    "video_url": null,
    "minutes_url": null,
    "detail_url": null,
@@ -435,7 +435,7 @@
    "item_count_total": 0,
    "item_count_relevant": 0,
    "first_seen_at": "2026-12-04T03:09:52.724791-06:00",
-   "last_changed_at": "2026-12-04T03:09:52.724791-06:00"
+   "last_changed_at": "2026-12-08T16:24:28.720676-06:00"
   },
   {
    "id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5",
@@ -10139,7 +10139,7 @@
     }
    ],
    "outcome": {
-    "action": "Substituted",
+    "action": "Recommended to Pass",
     "date": "2026-12-07",
     "tally": null
    },
@@ -10172,7 +10172,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-04T03:09:52.724791-06:00",
-   "last_changed_at": "2026-12-04T22:22:43.240417-06:00"
+   "last_changed_at": "2026-12-08T16:24:28.720676-06:00"
   },
   {
    "id": "cpc:2026-12-17#5946-5962-and-5937-5965-n-sheridan-rd",
@@ -11438,7 +11438,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChoKKtSxmSABoLzrz9kK2'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chq3SU94p59RCNymqMyZ7'}",
     "summary": "",
     "categories": [
      {
@@ -11551,6 +11551,16 @@
    "type": "notice_new",
    "ref_id": "watch:doh-qap:9d70c64b4395",
    "at": "2026-12-07T18:31:30.539227-06:00"
+  },
+  {
+   "type": "agenda_posted",
+   "ref_id": "elms:64546A00-58EF-F111-84E9-001DD80B58E5",
+   "at": "2026-12-08T16:24:28.720676-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5#SO2026-0026039",
+   "at": "2026-12-08T16:24:28.720676-06:00"
   }
  ]
 }
