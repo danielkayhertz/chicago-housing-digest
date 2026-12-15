@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T20:29:06.942936-06:00",
+ "generated_at": "2026-12-15T02:40:17.395131-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-13T20:29:06.942936-06:00",
+   "last_success_at": "2026-12-15T02:40:17.395131-06:00",
    "status": "ok",
    "message": ""
   },
@@ -11,47 +11,47 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-11-29%27+and+EventDate+le+datetime%272027-02-11%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-01%27+and+EventDate+le+datetime%272027-02-13%27"
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-13T20:29:06.942936-06:00",
+   "last_success_at": "2026-12-15T02:40:17.395131-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-13T20:29:06.942936-06:00",
+   "last_success_at": "2026-12-15T02:40:17.395131-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-13T20:29:06.942936-06:00",
+   "last_success_at": "2026-12-15T02:40:17.395131-06:00",
    "status": "stale",
-   "message": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped; elms:5C971227-8CD4-F111-A05C-001DD80FDA55: 7 numbered agenda entries have no record number and were skipped"
+   "message": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-13T20:29:06.942936-06:00",
+   "last_success_at": "2026-12-15T02:40:17.395131-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Chzq8sxvdJRjSv3i4acfZ'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci3DFTgwGtjKeYnn8T86M'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-13T20:29:06.942936-06:00",
+   "last_success_at": "2026-12-15T02:40:17.395131-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-13T20:29:06.942936-06:00",
+   "last_success_at": "2026-12-15T02:40:17.395131-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-13T20:29:06.942936-06:00",
+   "last_success_at": "2026-12-15T02:40:17.395131-06:00",
    "status": "ok",
    "message": ""
   }
@@ -429,13 +429,13 @@
    "location": "201A, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
    "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/b7514dbd-50c5-4077-8a70-0e1badd5eb3e.pdf",
    "video_url": "https://vimeo.com/manage/videos/1253368974",
-   "minutes_url": null,
+   "minutes_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/d9e081cb-68bb-4547-a642-34c007305b0a.pdf",
    "detail_url": null,
    "needs_ai_extraction": true,
    "item_count_total": 0,
    "item_count_relevant": 0,
    "first_seen_at": "2026-12-04T03:09:52.724791-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
   },
   {
    "id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5",
@@ -445,17 +445,17 @@
    "jurisdiction": "chicago",
    "start": "2026-12-14T10:00:00-06:00",
    "time_known": true,
-   "status": "scheduled",
+   "status": "held",
    "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
    "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/2d6966b2-e87a-4a21-8989-4ac3040f53df.pdf",
-   "video_url": null,
-   "minutes_url": null,
+   "video_url": "https://vimeo.com/manage/videos/1254323594",
+   "minutes_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/fbe458c5-634a-4338-b77b-ef57990e0191.pdf",
    "detail_url": null,
    "needs_ai_extraction": false,
    "item_count_total": 5,
    "item_count_relevant": 5,
    "first_seen_at": "2026-11-13T12:31:51.122734-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
@@ -485,7 +485,7 @@
    "jurisdiction": "chicago",
    "start": "2026-12-16T09:00:00-06:00",
    "time_known": true,
-   "status": "scheduled",
+   "status": "cancelled",
    "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
    "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/558421c6-8e01-4094-84e7-f498d0884dce.pdf",
    "video_url": null,
@@ -495,7 +495,7 @@
    "item_count_total": 3,
    "item_count_relevant": 3,
    "first_seen_at": "2026-12-11T22:11:56.785931-06:00",
-   "last_changed_at": "2026-12-11T22:11:56.785931-06:00"
+   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
   },
   {
    "id": "cpc:2026-12-17",
@@ -10382,6 +10382,14 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/00911419-a2cd-4951-8ed4-e79555a172fd.pdf"
     },
     {
+     "label": "SO2026-0029411 Substitute Ordinance to add TIF Funding - 2nd final",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/d70f0770-ad26-4a04-b3f2-b687519b7841.pdf"
+    },
+    {
+     "label": "SO2026-0029411 Substitute Exhibit A to add TIF Funding - 2nd final",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/a729bf07-4b58-4177-8930-707234155c75.pdf"
+    },
+    {
      "label": "O2026-0029411 Ordinance",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/f7a48aad-56aa-4224-81c5-903ca5af0f79.pdf"
     },
@@ -10404,7 +10412,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci3DKW2SHbLGyrLz23eap'}",
     "summary": "",
     "categories": [
      {
@@ -10430,11 +10438,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "051756b408b2f785",
+    "content_hash": "17abbf2db31e8480",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
   },
   {
    "id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030617",
@@ -11348,7 +11356,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChzqAhBajAntzCqV3iZQ2'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11395,7 +11403,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChzqArwDc9wkP77tEUbA6'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11450,7 +11458,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChzqB4XyD3KxfCDasg3Jx'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11489,6 +11497,10 @@
     {
      "label": "PD Application",
      "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/5959_N_Sheridan_PD_As_Filed_Application.pdf"
+    },
+    {
+     "label": "Presentation",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/5959_N_Sheridan_DRAFT_IN_PROGRESS_Presentation_v_5_POST.pdf"
     }
    ],
    "outcome": null,
@@ -11501,7 +11513,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci3DKba4V6nGwVw3t8qFM'}",
     "summary": "",
     "categories": [
      {
@@ -11527,11 +11539,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "e20e6d3d337fd483",
+    "content_hash": "7bc8c1643037cd14",
     "overridden": false
    },
    "first_seen_at": "2026-11-27T22:44:50.306819-06:00",
-   "last_changed_at": "2026-11-27T22:44:50.306819-06:00"
+   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
   },
   {
    "id": "cpc:2026-12-17#822-w-wilson-ave",
@@ -11542,6 +11554,10 @@
     {
      "label": "LPO Application",
      "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/822_W_Wilson_Ave_Lakefront_Protection_Application_PD_37_As-FIled.pdf"
+    },
+    {
+     "label": "Presentation",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/822_W_Wilson_Ave_LPO_No_811_CPC_PPT.pdf"
     }
    ],
    "outcome": null,
@@ -11554,7 +11570,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci3DKkxco3297CxuWsLmU'}",
     "summary": "",
     "categories": [
      {
@@ -11580,18 +11596,23 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "72d4804ce7d7f5a9",
+    "content_hash": "e7d9f344a3a2afae",
     "overridden": false
    },
    "first_seen_at": "2026-11-27T22:44:50.306819-06:00",
-   "last_changed_at": "2026-12-02T03:00:49.106500-06:00"
+   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
   },
   {
    "id": "cpc:2026-12-17#1229-w-concord-pl",
    "meeting_id": "cpc:2026-12-17",
    "source_ref": "1229 W. Concord Pl.",
    "title": "A courtesy presentation of a proposed site plan review and minor change for development within Waterway Residential-Business Planned Development No. 1438, generally located at 1229 W. Concord Place. The applicant proposes to establish an interim outdoor spectator sports venue with a seating capacity of up to 4,500 ticketed attendees, together with outdoor fan experience areas and support areas, and accessory parking. The venue would utilize the existing former firehouse within the PD. Field, spectator, fan experience, and outdoor support areas would consist of demountable/modular and other temporary facilities and equipment.",
-   "attachments": [],
+   "attachments": [
+    {
+     "label": "Presentation",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/3_1229_W_Concord_Pl_PD_1438_CPC_Presentation-Draft-External.pdf"
+    }
+   ],
    "outcome": null,
    "extraction": "structured",
    "geography_hint": {
@@ -11602,7 +11623,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci3DKqi7fZEBmzzdUXHXQ'}",
     "summary": "",
     "categories": [
      {
@@ -11628,11 +11649,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "b83645fda3062c50",
+    "content_hash": "ee4693456b5c54d6",
     "overridden": false
    },
    "first_seen_at": "2026-11-27T22:44:50.306819-06:00",
-   "last_changed_at": "2026-11-27T22:44:50.306819-06:00"
+   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
   },
   {
    "id": "cpc:2026-12-17#item-4",
@@ -12822,14 +12843,55 @@
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
    "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+  },
+  {
+   "id": "watch:doh-home:12f01e8b5ac6",
+   "source_id": "watch",
+   "body": "Chicago Department of Housing",
+   "kind": "page_change",
+   "title": "New on Department of Housing home: Department of Housing Shares Its 2026 Highlight Reel",
+   "url": "https://www.chicago.gov/content/city/en/depts/doh/provdrs/housing_resources/news/2026/december/department-of-housing-shares-its-2026-highlight-reel.html",
+   "detail": "Department of Housing Shares Its 2026 Highlight Reel",
+   "new_link": true,
+   "posted_at": "2026-12-15T02:40:17.395131-06:00",
+   "deadline": null,
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci3DKwEW53AJeiRQBnC65'}",
+    "summary": "",
+    "categories": [
+     {
+      "id": "housing-agenda",
+      "via": "keyword",
+      "detail": "Department of Housing"
+     }
+    ],
+    "geography": {
+     "address": null,
+     "ward": null,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "330bf1e2c6809c3f",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-15T02:40:17.395131-06:00",
+   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
   }
  ],
  "events": [
-  {
-   "type": "meeting_cancelled",
-   "ref_id": "cdc:2026-12-08",
-   "at": "2026-11-30T18:05:16.797503-06:00"
-  },
   {
    "type": "item_added",
    "ref_id": "cpc:2026-11-19#2800-n-sheridan-rd",
@@ -12999,6 +13061,16 @@
    "type": "meeting_new",
    "ref_id": "elms:B5F82D34-71F5-F111-84EB-001DD80EFCF5",
    "at": "2026-12-11T22:11:56.785931-06:00"
+  },
+  {
+   "type": "meeting_cancelled",
+   "ref_id": "elms:B5F82D34-71F5-F111-84EB-001DD80EFCF5",
+   "at": "2026-12-15T02:40:17.395131-06:00"
+  },
+  {
+   "type": "notice_new",
+   "ref_id": "watch:doh-home:12f01e8b5ac6",
+   "at": "2026-12-15T02:40:17.395131-06:00"
   }
  ]
 }
