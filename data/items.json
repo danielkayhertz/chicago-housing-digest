@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T23:02:12.191518-06:00",
+ "generated_at": "2026-12-16T14:17:48.360979-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-15T23:02:12.191518-06:00",
+   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
    "status": "ok",
    "message": ""
   },
@@ -11,49 +11,49 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-01%27+and+EventDate+le+datetime%272027-02-13%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-02%27+and+EventDate+le+datetime%272027-02-14%27"
   },
   {
    "source_id": "clihtf",
    "last_success_at": "2026-12-15T02:40:17.395131-06:00",
    "status": "error",
-   "message": "FetchError: None https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-12-01+00%3A00%3A00&end_date=2027-02-13+23%3A59%3A59&per_page=50&page=1 invalid JSON: Expecting value: line 1 column 1 (char 0)"
+   "message": "FetchError: 403 https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-12-02+00%3A00%3A00&end_date=2027-02-14+23%3A59%3A59&per_page=50&page=1"
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-15T23:02:12.191518-06:00",
+   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-15T23:02:12.191518-06:00",
+   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
    "status": "stale",
    "message": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-15T23:02:12.191518-06:00",
+   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4pRsQomrhUbZ4xx5nUC'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62FnrLkoBwyYXs372gj'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-15T23:02:12.191518-06:00",
+   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-15T23:02:12.191518-06:00",
-   "status": "ok",
-   "message": ""
+   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
+   "status": "stale",
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62Gc6TYcmkNY5KZHTYz'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62GgtBzwE8sy6Q7buXH'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-15T23:02:12.191518-06:00",
-   "status": "stale",
-   "message": "watch page clihtf-quarterly looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-annual looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-landlord looks like a stub (only 58 chars of text); snapshot kept, no notices"
+   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
+   "status": "ok",
+   "message": ""
   }
  ],
  "meetings": [
@@ -516,6 +516,46 @@
    "item_count_relevant": 4,
    "first_seen_at": "2026-10-18T09:35:16.093878-05:00",
    "last_changed_at": "2026-11-27T22:44:50.306819-06:00"
+  },
+  {
+   "id": "ihda:ihda-finance-committee:2026-12-18",
+   "source_id": "ihda",
+   "body": "IHDA Finance Committee",
+   "body_id": "ihda-finance-committee",
+   "jurisdiction": "state",
+   "start": "2026-12-18T10:00:00-06:00",
+   "time_known": true,
+   "status": "scheduled",
+   "location": null,
+   "agenda_url": "https://www.ihda.org/wp-content/uploads/2026/12/Finance-Committee-Agenda.pdf",
+   "video_url": null,
+   "minutes_url": null,
+   "detail_url": "https://www.ihda.org/about-ihda/public-meetings-and-notices/",
+   "needs_ai_extraction": true,
+   "item_count_total": 0,
+   "item_count_relevant": 0,
+   "first_seen_at": "2026-12-16T14:17:48.360979-06:00",
+   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
+  },
+  {
+   "id": "ihda:ihda-board:2026-12-18",
+   "source_id": "ihda",
+   "body": "IHDA Board",
+   "body_id": "ihda-board",
+   "jurisdiction": "state",
+   "start": "2026-12-18T11:00:00-06:00",
+   "time_known": true,
+   "status": "scheduled",
+   "location": null,
+   "agenda_url": "https://www.ihda.org/wp-content/uploads/2026/12/1218-Agenda.pdf",
+   "video_url": null,
+   "minutes_url": null,
+   "detail_url": "https://www.ihda.org/about-ihda/public-meetings-and-notices/",
+   "needs_ai_extraction": true,
+   "item_count_total": 0,
+   "item_count_relevant": 0,
+   "first_seen_at": "2026-12-16T14:17:48.360979-06:00",
+   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
   },
   {
    "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
@@ -10167,7 +10207,7 @@
    "id": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5#SO2026-0026039",
    "meeting_id": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5",
    "source_ref": "SO2026-0026039",
-   "title": "Amendment of Municipal Code Titles 1, 2, 4 and 14 by modifying various sections regarding debt checks",
+   "title": "Amendment of Municipal Code Titles 1, 2, 4 and 14A by modifying various sections regarding debt checks",
    "attachments": [
     {
      "label": "W3 - Debt Check Revisory 6.4.26 Revised Draft",
@@ -10196,7 +10236,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62HN1AFnq4vUUUQ4gqR'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10216,11 +10256,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "35f54fcb53899f39",
+    "content_hash": "bf0100d5c61c0d63",
     "overridden": false
    },
    "first_seen_at": "2026-12-04T03:09:52.724791-06:00",
-   "last_changed_at": "2026-12-09T19:30:30.994399-06:00"
+   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
   },
   {
    "id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0029416",
@@ -10276,6 +10316,10 @@
    "title": "Intergovernmental agreement with Chicago Board of Education to provide tax increment financing (TIF) assistance for improvements at Madigan Park at 4707 W Marquette Rd",
    "attachments": [
     {
+     "label": "O2026-0030643 Ex B - IGA with subex A and B (CORRECTED)",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/6e62d4ea-3020-4222-9b60-5f3b69f083d4.pdf"
+    },
+    {
      "label": "O2026-0030643 Ex A",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/85ba84fb-3530-4036-acf5-93417b6a7c0f.pdf"
     },
@@ -10290,15 +10334,23 @@
     {
      "label": "O2026-0030643 Ordinance",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/e5997892-763a-4633-a021-194ed7f518e4.pdf"
+    },
+    {
+     "label": "O2026-0030643 Ordinance (CORRECTED)",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/096667a9-3ea1-42a1-991f-476f139f61ec.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-14",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62HWB3JjxiXsvn74k8Y'}",
     "summary": "",
     "categories": [
      {
@@ -10324,11 +10376,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "770a4909ea04e47b",
+    "content_hash": "51f44ba478eea41b",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
   },
   {
    "id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030635",
@@ -10432,7 +10484,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4pTNpQX75nr87uWoqco'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62Hfqxk7FBY7EZ2iHEF'}",
     "summary": "",
     "categories": [
      {
@@ -10510,7 +10562,7 @@
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030367",
    "meeting_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "source_ref": "O2026-0030367",
+   "source_ref": "SO2026-0030367",
    "title": "Amendment of Municipal Code Section 17-12-1105-B allowing approval for event-activated and static roof signs on certain Team Buildings located within Wrigley Field Adjacent Special Sign District",
    "attachments": [
     {
@@ -10518,7 +10570,11 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/28af322c-351d-4b32-ad53-c06df7323cb0.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
@@ -10548,7 +10604,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030521",
@@ -10887,9 +10943,13 @@
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0025471",
    "meeting_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "source_ref": "O2026-0025471",
+   "source_ref": "SO2026-0025471",
    "title": "Zoning Reclassification Map No. 12-J at 4970 S Archer Ave - App No. A-9125",
    "attachments": [
+    {
+     "label": "SO2026-0025471",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/4cc15dd5-6a3f-44bc-9627-0d0ca9e7c054.pdf"
+    },
     {
      "label": "w14 - o25471",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/ed4123b3-fef1-4bc5-b731-1cf159714916.pdf"
@@ -10901,7 +10961,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62HpxtxvfNLmtBxiyHr'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10921,16 +10981,16 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "fb7336cd4fa8acaa",
+    "content_hash": "d50099eee4e57ebb",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028741",
    "meeting_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "source_ref": "O2026-0028741",
+   "source_ref": "SO2026-0028741",
    "title": "Zoning Reclassification Map No. 16-E at 370 E Garfield Blvd - App No. 23174",
    "attachments": [
     {
@@ -10946,8 +11006,16 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/4f6d2e14-bfb6-40af-b684-0180564bc4cb.pdf"
     },
     {
+     "label": "SO2026-0028741 Final Statements and Plans",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/4205c43e-b666-4216-9509-e6934f00075e.pdf"
+    },
+    {
      "label": "O2026-0028741 Application",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/61a528fa-3f3c-4f00-897d-718be4ccfabd.pdf"
+    },
+    {
+     "label": "SO2026-0028741 Final Ordinance",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/a2563f15-adb1-425b-bfd6-328c1ed0b14a.pdf"
     }
    ],
    "outcome": null,
@@ -10956,7 +11024,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62HzPBiCJXkR4ZZN3YU'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10976,18 +11044,30 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "71c5ec742cfc1184",
+    "content_hash": "d070e6b62b09a65b",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027372",
    "meeting_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "source_ref": "O2026-0027372",
-   "title": "Zoning Reclassification Map No. 10-E at 3927-3933 S Martin Luther King, Jr. Dr. - App No. 23135",
+   "source_ref": "SO2026-0027372",
+   "title": "Zoning Reclassification Map No. 10-E at 3927-3933 S Martin Luther King, Jr. Dr. - App No. 23135T1",
    "attachments": [
+    {
+     "label": "SO2026-0027372 Final Ordinance",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/d45bf045-9a6d-4ed3-942a-2176e403b3d5.pdf"
+    },
+    {
+     "label": "SO2026-0027372 Final Narrative and Plans",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/0e63ed26-1058-4a5e-a83b-ab58ba55c94d.pdf"
+    },
+    {
+     "label": "SO2026-0027372 Substitute Application Page",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/5367c03c-ddae-4026-9f09-da96b2f3e69f.pdf"
+    },
     {
      "label": "O2026-0027372 EDS",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/53f161fa-3085-4ab1-be1a-2f818210565a.pdf"
@@ -11007,7 +11087,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62J9vQx8av51xU6N6Ya'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11027,11 +11107,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "784d57290b10e66a",
+    "content_hash": "3018e879c8008761",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029414",
@@ -11087,12 +11167,20 @@
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029363",
    "meeting_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "source_ref": "O2026-0029363",
+   "source_ref": "SO2026-0029363",
    "title": "Zoning Reclassification Map No. 28-J at 3857 W 111th St - App No. 23183",
    "attachments": [
     {
+     "label": "SO2026-0029363 Final Ordinance",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/e8accc72-6d75-416b-9111-90690bcfc505.pdf"
+    },
+    {
      "label": "O2026-0029363 Application",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/0072f592-7291-4b2e-b9ef-2c71ac41cb64.pdf"
+    },
+    {
+     "label": "SO2026-0029363 Final Statements and Plans",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/c3be789a-28ce-4529-a21f-e741a0a1e295.pdf"
     },
     {
      "label": "O2026-0029363 Ordinance",
@@ -11109,7 +11197,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62JKNBtjrCade6162ZV'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11129,11 +11217,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "510aa6ef0f89ff7e",
+    "content_hash": "4e0f26f9785e971f",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2024-0011145",
@@ -11533,7 +11621,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4pTUh81ZeLufRzWwppt'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62JR9hVye2muZeFzx2d'}",
     "summary": "",
     "categories": [
      {
@@ -11590,7 +11678,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4pTeB8oVhQQZoPnEZsB'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62JaPKy2u4wqCFayk65'}",
     "summary": "",
     "categories": [
      {
@@ -11643,7 +11731,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4pTipgLW3b5aFBNkhVv'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62Jf4cMjjkbB7PhGYuQ'}",
     "summary": "",
     "categories": [
      {
@@ -12878,7 +12966,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4poiKE31Hs1CF15U2y2'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62JoMBvNSjDurnB26Zf'}",
     "summary": "",
     "categories": [
      {
@@ -12912,16 +13000,6 @@
   }
  ],
  "events": [
-  {
-   "type": "item_added",
-   "ref_id": "cpc:2026-11-19#2800-n-sheridan-rd",
-   "at": "2026-12-02T03:00:49.106500-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "cpc:2026-11-19#2800-n-sheridan-rd-2",
-   "at": "2026-12-02T03:00:49.106500-06:00"
-  },
   {
    "type": "outcome_recorded",
    "ref_id": "elms:5C971227-8CD4-F111-A05C-001DD80FDA55#SO2026-0027231",
@@ -13096,6 +13174,26 @@
    "type": "meeting_new",
    "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
    "at": "2026-12-15T23:02:12.191518-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030367",
+   "at": "2026-12-16T14:17:48.360979-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030643",
+   "at": "2026-12-16T14:17:48.360979-06:00"
+  },
+  {
+   "type": "meeting_new",
+   "ref_id": "ihda:ihda-board:2026-12-18",
+   "at": "2026-12-16T14:17:48.360979-06:00"
+  },
+  {
+   "type": "meeting_new",
+   "ref_id": "ihda:ihda-finance-committee:2026-12-18",
+   "at": "2026-12-16T14:17:48.360979-06:00"
   }
  ]
 }
