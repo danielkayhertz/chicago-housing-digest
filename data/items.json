@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T21:15:11.239645-06:00",
+ "generated_at": "2026-12-17T11:13:48.049775-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
+   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
    "status": "ok",
    "message": ""
   },
@@ -11,49 +11,49 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-02%27+and+EventDate+le+datetime%272027-02-14%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-03%27+and+EventDate+le+datetime%272027-02-15%27"
   },
   {
    "source_id": "clihtf",
    "last_success_at": "2026-12-16T21:15:11.239645-06:00",
-   "status": "ok",
-   "message": ""
+   "status": "error",
+   "message": "FetchError: None https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-12-03+00%3A00%3A00&end_date=2027-02-15+23%3A59%3A59&per_page=50&page=1 invalid JSON: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
+   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
+   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
    "status": "stale",
-   "message": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
+   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a68idSK6VSHqcXuRkx'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g3H43bcbBeXEPbqXxV'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
+   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
+   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a6vWvvgB8gHqgnHPQr'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a71FCJPdysCRFTWDH8'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g4QqPc4JVSKk8VUwMD'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g4VbP7Vm75qFhvXGHA'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
-   "status": "ok",
-   "message": ""
+   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
+   "status": "stale",
+   "message": "watch page clihtf-quarterly looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-annual looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-landlord looks like a stub (only 58 chars of text); snapshot kept, no notices"
   }
  ],
  "meetings": [
@@ -505,7 +505,7 @@
    "jurisdiction": "chicago",
    "start": "2026-12-17T10:00:00-06:00",
    "time_known": false,
-   "status": "scheduled",
+   "status": "held",
    "location": null,
    "agenda_url": "https://www.chicago.gov/content/city/en/depts/dcd/supp_info/chicago_plan_commission/December_2026_Plan_Commission_Hearing.html",
    "video_url": null,
@@ -515,7 +515,7 @@
    "item_count_total": 4,
    "item_count_relevant": 4,
    "first_seen_at": "2026-10-18T09:35:16.093878-05:00",
-   "last_changed_at": "2026-11-27T22:44:50.306819-06:00"
+   "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
   },
   {
    "id": "ihda:ihda-finance-committee:2026-12-18",
@@ -567,15 +567,15 @@
    "time_known": true,
    "status": "scheduled",
    "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
-   "agenda_url": null,
+   "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/c1d79d22-6526-4683-839c-3c7e06987cbe.pdf",
    "video_url": null,
    "minutes_url": null,
    "detail_url": null,
    "needs_ai_extraction": false,
-   "item_count_total": 0,
-   "item_count_relevant": 0,
+   "item_count_total": 4,
+   "item_count_relevant": 4,
    "first_seen_at": "2026-12-15T23:02:12.191518-06:00",
-   "last_changed_at": "2026-12-15T23:02:12.191518-06:00"
+   "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
   }
  ],
  "items": [
@@ -10236,7 +10236,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a7aesTDuXDc4nnoZuz'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g56mEFkpkfpPFz7WkP'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10291,7 +10291,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a7ixC1ZTREvyKcQ797'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5EqQUitjn2UoR5cq1'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10362,7 +10362,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a7tMymcYbzsaiRmZ5q'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5QFCRUEoptjAQFEA7'}",
     "summary": "",
     "categories": [
      {
@@ -10504,7 +10504,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a83pFvhaZVxoVsFU6S'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5aCUxF573yPmRpXyi'}",
     "summary": "",
     "categories": [
      {
@@ -10993,7 +10993,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8DBKZK2DgjGEDL1jE'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5j4XwBPGCCMpmWAwW'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11060,7 +11060,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8Nc6oix28aSY5CPMR'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5tUpiKiSacfeJcjyn'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11127,7 +11127,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8Y67ZiiQDZmmHMNbe'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g642JWgVe2xp3AjLBq'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11245,7 +11245,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8hXeHBBGvoEggtYZC'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6DNNgwvNquUc3HMuL'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11312,7 +11312,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8rtTS8FFn9LT17ySJ'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6NoQX2UxPazWVzs4u'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11379,7 +11379,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a92GGR9djyzzj4yjKZ'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6YECJmzDEjSLgYi9f'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11505,7 +11505,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a9BmWe6P7gRp4dLsKL'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6hhTNK2nTCBn2kJJY'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11733,7 +11733,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a9HTa6idm7fxARM16G'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6ou2J72dZyfJ2MK3L'}",
     "summary": "",
     "categories": [
      {
@@ -11794,7 +11794,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a9Sexw66Gw6t6egopx'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6xj5yABpAVjGJjpK7'}",
     "summary": "",
     "categories": [
      {
@@ -11851,7 +11851,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a9c2mxRxTpWhAyxXCJ'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g78As6BtPAJkGv52Y9'}",
     "summary": "",
     "categories": [
      {
@@ -11930,6 +11930,202 @@
    },
    "first_seen_at": "2026-11-27T22:44:50.306819-06:00",
    "last_changed_at": "2026-11-27T22:44:50.306819-06:00"
+  },
+  {
+   "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#O2026-0029645",
+   "meeting_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
+   "source_ref": "O2026-0029645",
+   "title": "Fiscal Year 2027 Tax Levy",
+   "attachments": [
+    {
+     "label": "O2026-0029645 Mayoral Transmittal",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/75a05815-de58-49d0-9c03-2db213bdb763.pdf"
+    },
+    {
+     "label": "O2026-0029645 Tax Levy Ordinance",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/1468c7a1-f8fc-4634-8c63-3c173a96aedc.pdf"
+    }
+   ],
+   "outcome": null,
+   "extraction": "structured",
+   "geography_hint": null,
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g7FYcyC2JK3XV5Jjwz'}",
+    "summary": "",
+    "categories": [],
+    "geography": {
+     "address": null,
+     "ward": null,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "d5ae36711a1b2455",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#SO2026-0029650",
+   "meeting_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
+   "source_ref": "SO2026-0029650",
+   "title": "Issuance of general obligation bonds (2027-2028 General Obligation Borrowing Ordinance) and Amendment of Municipal Code Section 2-32-130 regarding bond transaction reporting",
+   "attachments": [
+    {
+     "label": "SO2026-0029650 Substitute Exhibit A",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/3c4b27b6-06cf-4c0c-a8af-d427f64ea34a.pdf"
+    },
+    {
+     "label": "SO2026-0029650 Substitute Ordinance",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/60358db8-0490-4c79-a23e-cfd6c8d1fb95.pdf"
+    },
+    {
+     "label": "O2026-0029650 EDS_Redacted",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/8d0db6c5-8c3a-4fd5-9ac9-00d43c8e5756.pdf"
+    },
+    {
+     "label": "O2026-0029650 Ordinance",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/5e7f6ac6-e6d5-46c5-943d-4551869d5712.pdf"
+    },
+    {
+     "label": "O2026-0029650 Ex A - Municipal Code Amendment Section 2-32-130",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/d81fb6fe-5fde-4ced-b030-fbf6b0f8240e.pdf"
+    },
+    {
+     "label": "O2026-0029650 Mayoral Transmittal",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/ea272c83-c2e2-4b58-aa4c-144f425ec57f.pdf"
+    }
+   ],
+   "outcome": null,
+   "extraction": "structured",
+   "geography_hint": null,
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g7V4UA8q6MyWP9jHBo'}",
+    "summary": "",
+    "categories": [],
+    "geography": {
+     "address": null,
+     "ward": null,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "5e9ba4868d7eec98",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0030771",
+   "meeting_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
+   "source_ref": "A2026-0030771",
+   "title": "Appointment of Ernest Lukasik as member of Northwest Home Equity Commission",
+   "attachments": [
+    {
+     "label": "A2026-0030771",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/3124709c-1fe5-4c20-a636-f8eb5b1e0f5d.pdf"
+    }
+   ],
+   "outcome": null,
+   "extraction": "structured",
+   "geography_hint": null,
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g7WFQYo1e9xdaq6rCy'}",
+    "summary": "",
+    "categories": [],
+    "geography": {
+     "address": null,
+     "ward": null,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "7f02d9e70a2bae7d",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0028820",
+   "meeting_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
+   "source_ref": "A2026-0028820",
+   "title": "Appointment of Dan Jacobs as member of Northwest Home Equity Commission",
+   "attachments": [
+    {
+     "label": "A2026-0028820",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/fac643ad-2656-450e-ba05-247c49f4bdfe.pdf"
+    }
+   ],
+   "outcome": null,
+   "extraction": "structured",
+   "geography_hint": null,
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g7aux1YEBHvf3QEewF'}",
+    "summary": "",
+    "categories": [],
+    "geography": {
+     "address": null,
+     "ward": null,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "3d46318f0592d3a0",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
   }
  ],
  "notices": [
@@ -13121,11 +13317,6 @@
  ],
  "events": [
   {
-   "type": "outcome_recorded",
-   "ref_id": "elms:5C971227-8CD4-F111-A05C-001DD80FDA55#SO2026-0027231",
-   "at": "2026-12-03T07:25:44.962900-06:00"
-  },
-  {
    "type": "meeting_new",
    "ref_id": "elms:64546A00-58EF-F111-84E9-001DD80B58E5",
    "at": "2026-12-04T03:09:52.724791-06:00"
@@ -13379,6 +13570,31 @@
    "type": "outcome_recorded",
    "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#SO2026-0029411",
    "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "agenda_posted",
+   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
+   "at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#O2026-0029645",
+   "at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#SO2026-0029650",
+   "at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0030771",
+   "at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0028820",
+   "at": "2026-12-17T11:13:48.049775-06:00"
   }
  ]
 }
