@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T11:13:48.049775-06:00",
+ "generated_at": "2026-12-17T15:13:44.753787-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_success_at": "2026-12-17T15:13:44.753787-06:00",
    "status": "ok",
    "message": ""
   },
@@ -15,45 +15,45 @@
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
-   "status": "error",
-   "message": "FetchError: None https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-12-03+00%3A00%3A00&end_date=2027-02-15+23%3A59%3A59&per_page=50&page=1 invalid JSON: Expecting value: line 1 column 1 (char 0)"
+   "last_success_at": "2026-12-17T15:13:44.753787-06:00",
+   "status": "ok",
+   "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_success_at": "2026-12-17T15:13:44.753787-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_success_at": "2026-12-17T15:13:44.753787-06:00",
    "status": "stale",
    "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_success_at": "2026-12-17T15:13:44.753787-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g3H43bcbBeXEPbqXxV'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zLSdqCwzLB5HCJD7K9'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_success_at": "2026-12-17T15:13:44.753787-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
+   "last_success_at": "2026-12-17T15:13:44.753787-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g4QqPc4JVSKk8VUwMD'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g4VbP7Vm75qFhvXGHA'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zMXx6B4e9JYaoGun3Z'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zMcjaJ79RofXwBPF78'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-17T11:13:48.049775-06:00",
-   "status": "stale",
-   "message": "watch page clihtf-quarterly looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-annual looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-landlord looks like a stub (only 58 chars of text); snapshot kept, no notices"
+   "last_success_at": "2026-12-17T15:13:44.753787-06:00",
+   "status": "ok",
+   "message": ""
   }
  ],
  "meetings": [
@@ -576,6 +576,26 @@
    "item_count_relevant": 4,
    "first_seen_at": "2026-12-15T23:02:12.191518-06:00",
    "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "id": "elms:3220B252-41FA-F111-A2CE-001DD800DBB0",
+   "source_id": "elms-zoning",
+   "body": "City Council Committee on Zoning",
+   "body_id": "ED9FC72B-B0D7-EC11-A7B4-001DD804F0C4",
+   "jurisdiction": "chicago",
+   "start": "2027-01-19T10:00:00-06:00",
+   "time_known": true,
+   "status": "scheduled",
+   "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+   "agenda_url": null,
+   "video_url": null,
+   "minutes_url": null,
+   "detail_url": null,
+   "needs_ai_extraction": false,
+   "item_count_total": 0,
+   "item_count_relevant": 0,
+   "first_seen_at": "2026-12-17T15:13:44.753787-06:00",
+   "last_changed_at": "2026-12-17T15:13:44.753787-06:00"
   }
  ],
  "items": [
@@ -10236,7 +10256,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g56mEFkpkfpPFz7WkP'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10291,7 +10311,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5EqQUitjn2UoR5cq1'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zNDNfmKQMATCCrZFtA'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10362,7 +10382,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5QFCRUEoptjAQFEA7'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zNNijw3peYuC16avMb'}",
     "summary": "",
     "categories": [
      {
@@ -10504,7 +10524,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5aCUxF573yPmRpXyi'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zNYDzHsWCdSnZAFFzB'}",
     "summary": "",
     "categories": [
      {
@@ -10993,7 +11013,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5j4XwBPGCCMpmWAwW'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11060,7 +11080,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g5tUpiKiSacfeJcjyn'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11127,7 +11147,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g642JWgVe2xp3AjLBq'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11245,7 +11265,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6DNNgwvNquUc3HMuL'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11312,7 +11332,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6NoQX2UxPazWVzs4u'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zNhizQb9xVMhWLShWu'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11379,7 +11399,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6YECJmzDEjSLgYi9f'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zNry7DGFnszt4Uoaon'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11505,7 +11525,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6hhTNK2nTCBn2kJJY'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zP2VqkWrDofnMB9aHK'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11733,7 +11753,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6ou2J72dZyfJ2MK3L'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zP7feH4uJsS5wPty1o'}",
     "summary": "",
     "categories": [
      {
@@ -11794,7 +11814,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g6xj5yABpAVjGJjpK7'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zPHAQ895WkxBkTuMp1'}",
     "summary": "",
     "categories": [
      {
@@ -11851,7 +11871,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g78As6BtPAJkGv52Y9'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zPSUVCccdRLK5Ugv89'}",
     "summary": "",
     "categories": [
      {
@@ -11952,7 +11972,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g7FYcyC2JK3XV5Jjwz'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zPXyP7sPuh6ftSsD8C'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -12015,7 +12035,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g7V4UA8q6MyWP9jHBo'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zPpjwYZrYxbJ69Sfi7'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -12058,7 +12078,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g7WFQYo1e9xdaq6rCy'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zPq8Fx9tKmM6HVEeDt'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -12101,7 +12121,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7g7aux1YEBHvf3QEewF'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci7zPupHmKZ7qoT785czR'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -13595,6 +13615,11 @@
    "type": "item_added",
    "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0028820",
    "at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "type": "meeting_new",
+   "ref_id": "elms:3220B252-41FA-F111-A2CE-001DD800DBB0",
+   "at": "2026-12-17T15:13:44.753787-06:00"
   }
  ]
 }
