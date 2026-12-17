@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16T14:17:48.360979-06:00",
+ "generated_at": "2026-12-16T21:15:11.239645-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
+   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
    "status": "ok",
    "message": ""
   },
@@ -15,43 +15,43 @@
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-15T02:40:17.395131-06:00",
-   "status": "error",
-   "message": "FetchError: 403 https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-12-02+00%3A00%3A00&end_date=2027-02-14+23%3A59%3A59&per_page=50&page=1"
+   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
+   "status": "ok",
+   "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
+   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
+   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
    "status": "stale",
    "message": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
+   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62FnrLkoBwyYXs372gj'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a68idSK6VSHqcXuRkx'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
+   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
+   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62Gc6TYcmkNY5KZHTYz'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62GgtBzwE8sy6Q7buXH'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a6vWvvgB8gHqgnHPQr'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a71FCJPdysCRFTWDH8'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-16T14:17:48.360979-06:00",
+   "last_success_at": "2026-12-16T21:15:11.239645-06:00",
    "status": "ok",
    "message": ""
   }
@@ -547,7 +547,7 @@
    "time_known": true,
    "status": "scheduled",
    "location": null,
-   "agenda_url": "https://www.ihda.org/wp-content/uploads/2026/12/1218-Agenda.pdf",
+   "agenda_url": "https://www.ihda.org/wp-content/uploads/2026/12/1218-Agenda-1.pdf",
    "video_url": null,
    "minutes_url": null,
    "detail_url": "https://www.ihda.org/about-ihda/public-meetings-and-notices/",
@@ -555,7 +555,7 @@
    "item_count_total": 0,
    "item_count_relevant": 0,
    "first_seen_at": "2026-12-16T14:17:48.360979-06:00",
-   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
@@ -10236,7 +10236,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62HN1AFnq4vUUUQ4gqR'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a7aesTDuXDc4nnoZuz'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10273,17 +10273,25 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/d1be00df-f669-4ff1-965d-c8c10d34e657.pdf"
     },
     {
+     "label": "O2026-0029416 CL",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/499fcc71-bcdf-4a99-8bcd-cfef433bebc1.pdf"
+    },
+    {
      "label": "O2026-0029416 Ordinance",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/1676c634-b0db-4b7e-8cf5-47c29d885b5b.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-14",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a7ixC1ZTREvyKcQ797'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10303,11 +10311,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "401131519cde8ab9",
+    "content_hash": "a39af198870146ae",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030643",
@@ -10338,6 +10346,10 @@
     {
      "label": "O2026-0030643 Ordinance (CORRECTED)",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/096667a9-3ea1-42a1-991f-476f139f61ec.pdf"
+    },
+    {
+     "label": "O2026-0030643 CL",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/a11c30c3-abd0-4921-9370-65ffa8336c98.pdf"
     }
    ],
    "outcome": {
@@ -10350,7 +10362,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62HWB3JjxiXsvn74k8Y'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a7tMymcYbzsaiRmZ5q'}",
     "summary": "",
     "categories": [
      {
@@ -10376,11 +10388,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "51f44ba478eea41b",
+    "content_hash": "d876622f5e047034",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030635",
@@ -10466,6 +10478,10 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/f7a48aad-56aa-4224-81c5-903ca5af0f79.pdf"
     },
     {
+     "label": "SO2026-0029411 CL",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/ea8d743f-b404-4678-a8cc-d8c8be796ce4.pdf"
+    },
+    {
      "label": "SO2026-0029411 Substitute Ordinance",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/9fe6e12e-d1e0-4314-9755-507f1b839388.pdf"
     },
@@ -10478,13 +10494,17 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/c87150f9-35bd-4468-83e7-f555f40800b4.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-14",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62Hfqxk7FBY7EZ2iHEF'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a83pFvhaZVxoVsFU6S'}",
     "summary": "",
     "categories": [
      {
@@ -10510,11 +10530,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "17abbf2db31e8480",
+    "content_hash": "27b2d9521695b0bd",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030617",
@@ -10853,7 +10873,11 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/32197ca7-ed46-4f55-bb80-67a8e0a1e01d.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
@@ -10883,7 +10907,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#Or2026-0030597",
@@ -10908,7 +10932,11 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/52ed9c98-7afe-491d-87e3-3d1df5c80ff1.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
@@ -10938,7 +10966,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0025471",
@@ -10955,13 +10983,17 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/ed4123b3-fef1-4bc5-b731-1cf159714916.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62HpxtxvfNLmtBxiyHr'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8DBKZK2DgjGEDL1jE'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10985,7 +11017,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028741",
@@ -11018,13 +11050,17 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/a2563f15-adb1-425b-bfd6-328c1ed0b14a.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62HzPBiCJXkR4ZZN3YU'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8Nc6oix28aSY5CPMR'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11048,7 +11084,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027372",
@@ -11081,13 +11117,17 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/2c13cd7f-ff1b-4403-a666-fbe8ea0bbbd6.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62J9vQx8av51xU6N6Ya'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8Y67ZiiQDZmmHMNbe'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11111,7 +11151,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029414",
@@ -11132,7 +11172,11 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/7857e3bd-e783-43e8-ac1f-2517426c693d.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
@@ -11162,7 +11206,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029363",
@@ -11191,13 +11235,17 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/85abaa62-43c6-4119-90c4-a17ef6333dd4.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62JKNBtjrCade6162ZV'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8hXeHBBGvoEggtYZC'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11221,12 +11269,12 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2024-0011145",
    "meeting_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "source_ref": "O2024-0011145",
+   "source_ref": "SO2024-0011145",
    "title": "Zoning Reclassification Map No. 5-J at 3939-3941 W Dickens Ave - App No. 22521T1",
    "attachments": [
     {
@@ -11244,15 +11292,27 @@
     {
      "label": "O2024-0011145 Application",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/ecf2a97b-8347-4ceb-aba2-ee62e45bca43.pdf"
+    },
+    {
+     "label": "SO2024-0011145 Final Narrative and Plans",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/079982de-eb7f-4113-b8b4-b68ee98fdbec.pdf"
+    },
+    {
+     "label": "SO2024-0011145 Final Ordinance",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/971d0c2c-577e-461e-8bf3-d3a7922a30ca.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a8rtTS8FFn9LT17ySJ'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11272,21 +11332,29 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "3938fed5b04723bb",
+    "content_hash": "78943104eba3a767",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028742",
    "meeting_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "source_ref": "O2026-0028742",
+   "source_ref": "SO2026-0028742",
    "title": "Zoning Reclassification Map No. 5-H at 1933 N Winchester Ave - App No. 23175T1",
    "attachments": [
     {
+     "label": "SO2026-0028742 Final Narrative and Plans",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/215ff9bc-a3e1-4321-9aca-50bda593295d.pdf"
+    },
+    {
      "label": "O2026-0028742 EDS",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/6c485db4-e403-4741-b9a5-9434646c518d.pdf"
+    },
+    {
+     "label": "SO2026-0028742 Final Ordinance",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/a2c5d567-7ea1-4a77-8749-17f9d2e0fdff.pdf"
     },
     {
      "label": "O2026-0028742 Application",
@@ -11301,13 +11369,17 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/66bac463-36ce-499b-9d2d-8c2b26cdaf5b.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a92GGR9djyzzj4yjKZ'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11327,16 +11399,16 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "0a2116e5d64bdbc9",
+    "content_hash": "67bb2e5dac677deb",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027091",
    "meeting_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "source_ref": "O2026-0027091",
+   "source_ref": "SO2026-0027091",
    "title": "Zoning Reclassification Map No. 7-F at 2800-2828 N Sheridan Rd/400-418 W Diversey Pkwy and 2714-2750 N Lakeview Ave/401-419 W Diversey Pkwy - App No. 23117",
    "attachments": [
     {
@@ -11356,7 +11428,11 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/eaf6d20e-41b8-4e75-be5f-fa62ca4b9e34.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
@@ -11386,14 +11462,22 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027096",
    "meeting_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "source_ref": "O2026-0027096",
+   "source_ref": "SO2026-0027096",
    "title": "Zoning Reclassification Map No.  7-F at 2823-2844 N Sheridan Rd, 331-359 W Surf St, 2824-2844 and 2819-2937 N Commonwealth Ave, 301-323 W Oakdale Ave, 2820-2936 N Lake Shore Dr, 400-418 W Diversey Pkwy and 2800-2828 N Sheridan Rd - App No. 23118",
    "attachments": [
+    {
+     "label": "SO2026-0027096 Final Ordinance",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/98b8904e-3f91-4302-84a6-dbe1ac2a7923.pdf"
+    },
+    {
+     "label": "SO2026-0027096 Final Statement and Plans",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/dfb100eb-5423-4870-8f98-e099c260f5df.pdf"
+    },
     {
      "label": "O2026-0027096 Application",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/6a47fb2e-935a-4b34-b797-e8a2d91f1844.pdf"
@@ -11411,13 +11495,17 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/89681157-1147-4e54-9fd3-52bbb6759029.pdf"
     }
    ],
-   "outcome": null,
+   "outcome": {
+    "action": "Recommended to Pass",
+    "date": "2026-12-15",
+    "tally": null
+   },
    "extraction": "structured",
    "geography_hint": null,
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a9BmWe6P7gRp4dLsKL'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11437,11 +11525,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "b16a080f7402b3db",
+    "content_hash": "ddc61130aac8c4e9",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "elms:B5F82D34-71F5-F111-84EB-001DD80EFCF5#O2026-0029643",
@@ -11609,6 +11697,30 @@
     {
      "label": "Presentation",
      "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/5959_N_Sheridan_DRAFT_IN_PROGRESS_Presentation_v_5_POST.pdf"
+    },
+    {
+     "label": "Public Comments - Support",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/WrittenComments/5959_N_Sheridan_Support.pdf"
+    },
+    {
+     "label": "Public Comments - Against (Part 1 of 5)",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/WrittenComments/5959_N_Sheridan_Against_Pt_1.pdf"
+    },
+    {
+     "label": "Against - (Part 2 of 5)",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/WrittenComments/5959_N_Sheridan_Against_Pt_2.pdf"
+    },
+    {
+     "label": "Against - (Part 3 of 5)",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/WrittenComments/5959_N_Sheridan_Against_Pt_3.pdf"
+    },
+    {
+     "label": "Against - (Part 4 of 5)",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/WrittenComments/5959_N_Sheridan_Against_Pt_4.pdf"
+    },
+    {
+     "label": "Against - (Part 5 of 5)",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/WrittenComments/5959_N_Sheridan_Against_Pt_5.pdf"
     }
    ],
    "outcome": null,
@@ -11621,7 +11733,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62JR9hVye2muZeFzx2d'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a9HTa6idm7fxARM16G'}",
     "summary": "",
     "categories": [
      {
@@ -11647,11 +11759,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "7bc8c1643037cd14",
+    "content_hash": "2496466f62998d39",
     "overridden": false
    },
    "first_seen_at": "2026-11-27T22:44:50.306819-06:00",
-   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "cpc:2026-12-17#822-w-wilson-ave",
@@ -11666,6 +11778,10 @@
     {
      "label": "Presentation",
      "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/822_W_Wilson_Ave_LPO_No_811_CPC_PPT.pdf"
+    },
+    {
+     "label": "Public Comments",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/WrittenComments/12.17.2026_D2_Barbara_Maloy_Support.pdf"
     }
    ],
    "outcome": null,
@@ -11678,7 +11794,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62JaPKy2u4wqCFayk65'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a9Sexw66Gw6t6egopx'}",
     "summary": "",
     "categories": [
      {
@@ -11704,11 +11820,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "e7d9f344a3a2afae",
+    "content_hash": "d691aadff84e2a79",
     "overridden": false
    },
    "first_seen_at": "2026-11-27T22:44:50.306819-06:00",
-   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "cpc:2026-12-17#1229-w-concord-pl",
@@ -11719,6 +11835,10 @@
     {
      "label": "Presentation",
      "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/3_1229_W_Concord_Pl_PD_1438_CPC_Presentation-Draft-External.pdf"
+    },
+    {
+     "label": "Public Comments",
+     "url": "https://www.chicago.gov/content/dam/city/depts/zlup/Planning_and_Policy/Agendas/cpc_materials/12_2026/WrittenComments/TMRW_Flag_Comments_ALL.pdf"
     }
    ],
    "outcome": null,
@@ -11731,7 +11851,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62Jf4cMjjkbB7PhGYuQ'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci6a9c2mxRxTpWhAyxXCJ'}",
     "summary": "",
     "categories": [
      {
@@ -11757,11 +11877,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "ee4693456b5c54d6",
+    "content_hash": "ec6746ae9c7c1e25",
     "overridden": false
    },
    "first_seen_at": "2026-11-27T22:44:50.306819-06:00",
-   "last_changed_at": "2026-12-15T02:40:17.395131-06:00"
+   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
   },
   {
    "id": "cpc:2026-12-17#item-4",
@@ -12966,7 +13086,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci62JoMBvNSjDurnB26Zf'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [
      {
@@ -13194,6 +13314,71 @@
    "type": "meeting_new",
    "ref_id": "ihda:ihda-finance-committee:2026-12-18",
    "at": "2026-12-16T14:17:48.360979-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030647",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#Or2026-0030597",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0025471",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028741",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027372",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029414",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029363",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2024-0011145",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028742",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027091",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027096",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0029416",
+   "at": "2026-12-16T21:15:11.239645-06:00"
+  },
+  {
+   "type": "outcome_recorded",
+   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#SO2026-0029411",
+   "at": "2026-12-16T21:15:11.239645-06:00"
   }
  ]
 }

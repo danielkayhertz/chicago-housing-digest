@@ -1038,16 +1038,16 @@
   "zoning_to": null
  },
  "cpc:2026-12-17#1229-w-concord-pl": {
-  "content_hash": "ee4693456b5c54d6",
-  "failed_attempts": 3
+  "content_hash": "ec6746ae9c7c1e25",
+  "failed_attempts": 1
  },
  "cpc:2026-12-17#5946-5962-and-5937-5965-n-sheridan-rd": {
-  "content_hash": "7bc8c1643037cd14",
-  "failed_attempts": 3
+  "content_hash": "2496466f62998d39",
+  "failed_attempts": 1
  },
  "cpc:2026-12-17#822-w-wilson-ave": {
-  "content_hash": "e7d9f344a3a2afae",
-  "failed_attempts": 3
+  "content_hash": "d691aadff84e2a79",
+  "failed_attempts": 1
  },
  "cpc:2026-12-17#item-4": {
   "content_hash": "0aa36ebffce95946",
@@ -5225,8 +5225,8 @@
   "zoning_to": null
  },
  "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0029416": {
-  "content_hash": "401131519cde8ab9",
-  "failed_attempts": 3
+  "content_hash": "a39af198870146ae",
+  "failed_attempts": 1
  },
  "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030617": {
   "content_hash": "04788c1165bd2e70",
@@ -5237,44 +5237,44 @@
   "failed_attempts": 3
  },
  "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030643": {
-  "content_hash": "51f44ba478eea41b",
+  "content_hash": "d876622f5e047034",
   "failed_attempts": 1
  },
  "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#SO2026-0029411": {
-  "content_hash": "17abbf2db31e8480",
-  "failed_attempts": 3
+  "content_hash": "27b2d9521695b0bd",
+  "failed_attempts": 1
  },
  "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2024-0011145": {
-  "content_hash": "3938fed5b04723bb",
-  "failed_attempts": 3
+  "content_hash": "78943104eba3a767",
+  "failed_attempts": 1
  },
  "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0025471": {
   "content_hash": "d50099eee4e57ebb",
-  "failed_attempts": 1
+  "failed_attempts": 2
  },
  "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027091": {
   "content_hash": "b16d8a6591dee963",
   "failed_attempts": 3
  },
  "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027096": {
-  "content_hash": "b16a080f7402b3db",
-  "failed_attempts": 3
+  "content_hash": "ddc61130aac8c4e9",
+  "failed_attempts": 1
  },
  "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027372": {
   "content_hash": "3018e879c8008761",
-  "failed_attempts": 1
+  "failed_attempts": 2
  },
  "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028741": {
   "content_hash": "d070e6b62b09a65b",
-  "failed_attempts": 1
+  "failed_attempts": 2
  },
  "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028742": {
-  "content_hash": "0a2116e5d64bdbc9",
-  "failed_attempts": 3
+  "content_hash": "67bb2e5dac677deb",
+  "failed_attempts": 1
  },
  "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029363": {
   "content_hash": "4e0f26f9785e971f",
-  "failed_attempts": 1
+  "failed_attempts": 2
  },
  "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029414": {
   "content_hash": "460d2375d5e60018",
@@ -5310,7 +5310,7 @@
  },
  "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5#SO2026-0026039": {
   "content_hash": "bf0100d5c61c0d63",
-  "failed_attempts": 1
+  "failed_attempts": 2
  },
  "ihda:ihda-asset-management-committee:2026-11-20#asset-management-overview-as-of-september-30-2026": {
   "amount": null,
