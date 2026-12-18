@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T20:20:07.178584-06:00",
+ "generated_at": "2026-12-18T10:46:52.155963-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-17T20:20:07.178584-06:00",
+   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
    "status": "ok",
    "message": ""
   },
@@ -11,49 +11,49 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-03%27+and+EventDate+le+datetime%272027-02-15%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-04%27+and+EventDate+le+datetime%272027-02-16%27"
   },
   {
    "source_id": "clihtf",
    "last_success_at": "2026-12-17T20:20:07.178584-06:00",
-   "status": "ok",
-   "message": ""
+   "status": "error",
+   "message": "FetchError: None https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-12-04+00%3A00%3A00&end_date=2027-02-16+23%3A59%3A59&per_page=50&page=1 invalid JSON: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-17T20:20:07.178584-06:00",
+   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-17T20:20:07.178584-06:00",
+   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
    "status": "stale",
    "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-17T20:20:07.178584-06:00",
+   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci8PhV6fvebpnDVaqdoox'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9Xo5ZBXGan5RsQr68UW'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-17T20:20:07.178584-06:00",
+   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-17T20:20:07.178584-06:00",
+   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci8PiaxRcumb9EVhNbEWo'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci8Pifkf9ZZDrJ4G18uxM'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9XpDgrXWPzBkWreVsTW'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9XpJRrhQkCWneM1UixR'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-17T20:20:07.178584-06:00",
-   "status": "ok",
-   "message": ""
+   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
+   "status": "stale",
+   "message": "watch page clihtf-quarterly looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-annual looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-landlord looks like a stub (only 58 chars of text); snapshot kept, no notices"
   }
  ],
  "meetings": [
@@ -525,7 +525,7 @@
    "jurisdiction": "state",
    "start": "2026-12-18T10:00:00-06:00",
    "time_known": true,
-   "status": "scheduled",
+   "status": "held",
    "location": null,
    "agenda_url": "https://www.ihda.org/wp-content/uploads/2026/12/Finance-Committee-Agenda.pdf",
    "video_url": null,
@@ -535,7 +535,7 @@
    "item_count_total": 0,
    "item_count_relevant": 0,
    "first_seen_at": "2026-12-16T14:17:48.360979-06:00",
-   "last_changed_at": "2026-12-16T14:17:48.360979-06:00"
+   "last_changed_at": "2026-12-18T10:46:52.155963-06:00"
   },
   {
    "id": "ihda:ihda-board:2026-12-18",
@@ -11972,7 +11972,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci8PjAczAvvMEET9mQUGQ'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -12035,7 +12035,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci8PjSHZfKtVw8rse4c2m'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -12078,7 +12078,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci8PjTC8jbWyWoZdb1XYj'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -12121,7 +12121,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci8PjXpCC5QVJHHq7rKrx'}",
+    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
     "summary": "",
     "categories": [],
     "geography": {
@@ -13336,21 +13336,6 @@
   }
  ],
  "events": [
-  {
-   "type": "meeting_new",
-   "ref_id": "elms:64546A00-58EF-F111-84E9-001DD80B58E5",
-   "at": "2026-12-04T03:09:52.724791-06:00"
-  },
-  {
-   "type": "agenda_posted",
-   "ref_id": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5",
-   "at": "2026-12-04T03:09:52.724791-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5#SO2026-0026039",
-   "at": "2026-12-04T03:09:52.724791-06:00"
-  },
   {
    "type": "notice_new",
    "ref_id": "watch:doh-qap:9d70c64b4395",
