@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T10:46:52.155963-06:00",
+ "generated_at": "2026-12-18T15:09:20.666232-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
+   "last_success_at": "2026-12-18T15:09:20.666232-06:00",
    "status": "ok",
    "message": ""
   },
@@ -21,37 +21,37 @@
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
+   "last_success_at": "2026-12-18T15:09:20.666232-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
+   "last_success_at": "2026-12-18T15:09:20.666232-06:00",
    "status": "stale",
    "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
+   "last_success_at": "2026-12-18T15:09:20.666232-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9Xo5ZBXGan5RsQr68UW'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9sotGdX8vn1rhuFqQK4'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
+   "last_success_at": "2026-12-18T15:09:20.666232-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
+   "last_success_at": "2026-12-18T15:09:20.666232-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9XpDgrXWPzBkWreVsTW'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9XpJRrhQkCWneM1UixR'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9sq1WydoYpgRVqgcd6v'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9sq6MBvm7ttQDaaNSJp'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-18T10:46:52.155963-06:00",
+   "last_success_at": "2026-12-18T15:09:20.666232-06:00",
    "status": "stale",
    "message": "watch page clihtf-quarterly looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-annual looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-landlord looks like a stub (only 58 chars of text); snapshot kept, no notices"
   }
@@ -545,7 +545,7 @@
    "jurisdiction": "state",
    "start": "2026-12-18T11:00:00-06:00",
    "time_known": true,
-   "status": "scheduled",
+   "status": "held",
    "location": null,
    "agenda_url": "https://www.ihda.org/wp-content/uploads/2026/12/1218-Agenda-1.pdf",
    "video_url": null,
@@ -555,7 +555,7 @@
    "item_count_total": 0,
    "item_count_relevant": 0,
    "first_seen_at": "2026-12-16T14:17:48.360979-06:00",
-   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
+   "last_changed_at": "2026-12-18T15:09:20.666232-06:00"
   },
   {
    "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
@@ -10722,6 +10722,10 @@
     {
      "label": "O2026-0030523 Recommendation",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/4be91a9f-2533-4f68-b06b-28bf3428a925.pdf"
+    },
+    {
+     "label": "Rule 14 12_16_26 Recusal - Ald. Conway",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/b32d5226-a493-4f78-b93b-ab70b57ba153.pdf"
     }
    ],
    "outcome": null,
@@ -10730,7 +10734,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci9sqZcXFtUTZvDcuVK5D'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -10750,11 +10754,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "80d34cc07fd45746",
+    "content_hash": "c28946e444c19bb0",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-10T22:24:41.125001-06:00"
+   "last_changed_at": "2026-12-18T15:09:20.666232-06:00"
   },
   {
    "id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#Or2026-0028250",
