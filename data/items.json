@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T21:56:12.350888-06:00",
+ "generated_at": "2026-12-22T11:58:31.149388-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-21T21:56:12.350888-06:00",
+   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
    "status": "ok",
    "message": ""
   },
@@ -11,47 +11,47 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-07%27+and+EventDate+le+datetime%272027-02-19%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-08%27+and+EventDate+le+datetime%272027-02-20%27"
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-21T21:56:12.350888-06:00",
+   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-21T21:56:12.350888-06:00",
+   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-21T21:56:12.350888-06:00",
+   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
    "status": "stale",
-   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:F8691F79-75DF-F111-84EA-001DD80EFCF5: 1 numbered agenda entries have no record number and were skipped"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-21T21:56:12.350888-06:00",
+   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiG6G8zZ5go2fJVfjRgYm'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHCVau6WDcRDxDkgxoGJ'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-21T21:56:12.350888-06:00",
+   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-21T21:56:12.350888-06:00",
+   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiG6HCMVM2UJ1VwfwkDC5'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiG6HGtqgjCVLuZ4d78oJ'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHCWXCNzLNjnbc1TWCFT'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHCWbzMk8QMoiFWcQ9mD'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-21T21:56:12.350888-06:00",
+   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
    "status": "ok",
    "message": ""
   }
@@ -596,6 +596,26 @@
    "item_count_relevant": 0,
    "first_seen_at": "2026-12-21T14:15:02.955703-06:00",
    "last_changed_at": "2026-12-21T14:15:02.955703-06:00"
+  },
+  {
+   "id": "elms:01FCA74E-13FE-F111-A2D0-001DD803894A",
+   "source_id": "elms-finance",
+   "body": "City Council Committee on Finance",
+   "body_id": "D99FC72B-B0D7-EC11-A7B4-001DD804F0C4",
+   "jurisdiction": "chicago",
+   "start": "2027-01-12T10:00:00-06:00",
+   "time_known": true,
+   "status": "scheduled",
+   "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+   "agenda_url": null,
+   "video_url": null,
+   "minutes_url": null,
+   "detail_url": null,
+   "needs_ai_extraction": false,
+   "item_count_total": 0,
+   "item_count_relevant": 0,
+   "first_seen_at": "2026-12-22T11:58:31.149388-06:00",
+   "last_changed_at": "2026-12-22T11:58:31.149388-06:00"
   },
   {
    "id": "elms:3220B252-41FA-F111-A2CE-001DD800DBB0",
@@ -13679,6 +13699,11 @@
    "type": "meeting_new",
    "ref_id": "cpc:2027-02-18",
    "at": "2026-12-21T14:15:02.955703-06:00"
+  },
+  {
+   "type": "meeting_new",
+   "ref_id": "elms:01FCA74E-13FE-F111-A2D0-001DD803894A",
+   "at": "2026-12-22T11:58:31.149388-06:00"
   }
  ]
 }
