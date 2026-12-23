@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22T11:58:31.149388-06:00",
+ "generated_at": "2026-12-22T21:20:05.101320-06:00",
  "sources": [
   {
    "source_id": "cdc",
-   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
+   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
    "status": "ok",
    "message": ""
   },
@@ -15,43 +15,43 @@
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
+   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
+   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
+   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
    "status": "stale",
    "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
+   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHCVau6WDcRDxDkgxoGJ'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHwKHY3c1LbUAhbmTppL'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
+   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
+   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHCWXCNzLNjnbc1TWCFT'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHCWbzMk8QMoiFWcQ9mD'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHwLDw2oWe881WTE2WBs'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHwLJbL4x4akfYZjknZP'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-22T11:58:31.149388-06:00",
+   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
    "status": "ok",
    "message": ""
   }
@@ -10440,6 +10440,10 @@
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/1375fd2b-8555-43ea-8635-9fc8bc9edd84.pdf"
     },
     {
+     "label": "O2026-0030643 SIGNED",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/79186a12-3ce8-498e-bbc3-f5527377cebb.pdf"
+    },
+    {
      "label": "O2026-0030643 Ordinance",
      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/e5997892-763a-4633-a021-194ed7f518e4.pdf"
     },
@@ -10462,7 +10466,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHwLsHbSDqzKSA3ZneYt'}",
     "summary": "",
     "categories": [
      {
@@ -10488,11 +10492,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "d876622f5e047034",
+    "content_hash": "81ccd8e75fe09c73",
     "overridden": false
    },
    "first_seen_at": "2026-12-10T22:24:41.125001-06:00",
-   "last_changed_at": "2026-12-16T21:15:11.239645-06:00"
+   "last_changed_at": "2026-12-22T21:20:05.101320-06:00"
   },
   {
    "id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030635",
@@ -13420,16 +13424,6 @@
   }
  ],
  "events": [
-  {
-   "type": "agenda_posted",
-   "ref_id": "elms:64546A00-58EF-F111-84E9-001DD80B58E5",
-   "at": "2026-12-08T16:24:28.720676-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:F8691F79-75DF-F111-84EA-001DD80EFCF5#SO2026-0026039",
-   "at": "2026-12-08T16:24:28.720676-06:00"
-  },
   {
    "type": "agenda_posted",
    "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
