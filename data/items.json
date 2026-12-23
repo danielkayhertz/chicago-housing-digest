@@ -1,57 +1,57 @@
 {
- "generated_at": "2026-12-22T21:20:05.101320-06:00",
+ "generated_at": "2026-12-23T11:54:34.367256-06:00",
  "sources": [
   {
    "source_id": "cdc",
    "last_success_at": "2026-12-22T21:20:05.101320-06:00",
-   "status": "ok",
-   "message": ""
+   "status": "error",
+   "message": "ImplausibleResult: cdc: no meetings in window on the listing page"
   },
   {
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-08%27+and+EventDate+le+datetime%272027-02-20%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-09%27+and+EventDate+le+datetime%272027-02-21%27"
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
+   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
+   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
+   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
    "status": "stale",
    "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
+   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHwKHY3c1LbUAhbmTppL'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK612j7UDze3AZwyqz89'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
+   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
+   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHwLDw2oWe881WTE2WBs'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHwLJbL4x4akfYZjknZP'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK621QmLwwSeW4qdUHHZ'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK626Perja4tNZV3HESx'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-22T21:20:05.101320-06:00",
+   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
    "status": "ok",
    "message": ""
   }
@@ -576,6 +576,26 @@
    "item_count_relevant": 4,
    "first_seen_at": "2026-12-15T23:02:12.191518-06:00",
    "last_changed_at": "2026-12-21T14:15:02.955703-06:00"
+  },
+  {
+   "id": "elms:0998B4C9-E3FE-F111-A2D0-001DD803894A",
+   "source_id": "elms-finance",
+   "body": "City Council Committee on Finance",
+   "body_id": "D99FC72B-B0D7-EC11-A7B4-001DD804F0C4",
+   "jurisdiction": "chicago",
+   "start": "2026-12-27T12:00:00-06:00",
+   "time_known": true,
+   "status": "scheduled",
+   "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+   "agenda_url": null,
+   "video_url": null,
+   "minutes_url": null,
+   "detail_url": null,
+   "needs_ai_extraction": false,
+   "item_count_total": 0,
+   "item_count_relevant": 0,
+   "first_seen_at": "2026-12-23T11:54:34.367256-06:00",
+   "last_changed_at": "2026-12-23T11:54:34.367256-06:00"
   },
   {
    "id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A",
@@ -10466,7 +10486,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiHwLsHbSDqzKSA3ZneYt'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK62gUWUXqJxqDmGKx1y'}",
     "summary": "",
     "categories": [
      {
@@ -13698,6 +13718,11 @@
    "type": "meeting_new",
    "ref_id": "elms:01FCA74E-13FE-F111-A2D0-001DD803894A",
    "at": "2026-12-22T11:58:31.149388-06:00"
+  },
+  {
+   "type": "meeting_new",
+   "ref_id": "elms:0998B4C9-E3FE-F111-A2D0-001DD803894A",
+   "at": "2026-12-23T11:54:34.367256-06:00"
   }
  ]
 }
