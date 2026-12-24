@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:54:34.367256-06:00",
+ "generated_at": "2026-12-23T21:15:08.799651-06:00",
  "sources": [
   {
    "source_id": "cdc",
@@ -15,43 +15,43 @@
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
+   "last_success_at": "2026-12-23T21:15:08.799651-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
+   "last_success_at": "2026-12-23T21:15:08.799651-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
+   "last_success_at": "2026-12-23T21:15:08.799651-06:00",
    "status": "stale",
-   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiKpmB6mQmWq61vQa8WXt'}"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
+   "last_success_at": "2026-12-23T21:15:08.799651-06:00",
    "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK612j7UDze3AZwyqz89'}"
+   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiKpkMWJjqqfKuWG1VxEH'}"
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
+   "last_success_at": "2026-12-23T21:15:08.799651-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
+   "last_success_at": "2026-12-23T21:15:08.799651-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK621QmLwwSeW4qdUHHZ'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK626Perja4tNZV3HESx'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiKpmQ5NWxho7qiaPybtJ'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiKpmUuaWxggoVSB3rwHr'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-23T11:54:34.367256-06:00",
+   "last_success_at": "2026-12-23T21:15:08.799651-06:00",
    "status": "ok",
    "message": ""
   }
@@ -587,15 +587,15 @@
    "time_known": true,
    "status": "scheduled",
    "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
-   "agenda_url": null,
+   "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/4aea88dd-bac0-4b50-9bdb-d2ebd2f08019.pdf",
    "video_url": null,
    "minutes_url": null,
    "detail_url": null,
-   "needs_ai_extraction": false,
+   "needs_ai_extraction": true,
    "item_count_total": 0,
    "item_count_relevant": 0,
    "first_seen_at": "2026-12-23T11:54:34.367256-06:00",
-   "last_changed_at": "2026-12-23T11:54:34.367256-06:00"
+   "last_changed_at": "2026-12-23T21:15:08.799651-06:00"
   },
   {
    "id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A",
@@ -10486,7 +10486,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiK62gUWUXqJxqDmGKx1y'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiKpmygTBd8Cnxep9Ar6e'}",
     "summary": "",
     "categories": [
      {
@@ -13723,6 +13723,11 @@
    "type": "meeting_new",
    "ref_id": "elms:0998B4C9-E3FE-F111-A2D0-001DD803894A",
    "at": "2026-12-23T11:54:34.367256-06:00"
+  },
+  {
+   "type": "agenda_posted",
+   "ref_id": "elms:0998B4C9-E3FE-F111-A2D0-001DD803894A",
+   "at": "2026-12-23T21:15:08.799651-06:00"
   }
  ]
 }
