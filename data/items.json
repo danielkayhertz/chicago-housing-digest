@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:06:43.779175-06:00",
+ "generated_at": "2026-12-25T11:45:40.242568-06:00",
  "sources": [
   {
    "source_id": "cdc",
@@ -11,92 +11,52 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-10%27+and+EventDate+le+datetime%272027-02-22%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-11%27+and+EventDate+le+datetime%272027-02-23%27"
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-24T21:06:43.779175-06:00",
+   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-24T21:06:43.779175-06:00",
+   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-24T21:06:43.779175-06:00",
+   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
    "status": "stale",
-   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiMhvuugaWoBx95H948ea'}"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiNrxDNVFCh92okZVAK9G'}"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-24T21:06:43.779175-06:00",
-   "status": "stale",
-   "message": "elms:64546A00-58EF-F111-84E9-001DD80B58E5: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiMhv4V65JPGFiT2negFA'}"
+   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
+   "status": "ok",
+   "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-24T21:06:43.779175-06:00",
+   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-24T21:06:43.779175-06:00",
+   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiMhw8AsPegW1ErXPXJD1'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiMhwD545H5N7Dcseu3JS'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiNrxQdQS6rC9B1nba9qd'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiNrxVTNhG53DMHaNcLCo'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-24T21:06:43.779175-06:00",
+   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
    "status": "ok",
    "message": ""
   }
  ],
  "meetings": [
-  {
-   "id": "clihtf:10000839",
-   "source_id": "clihtf",
-   "body": "CLIHTF Board of Directors",
-   "body_id": "clihtf-board",
-   "jurisdiction": "chicago",
-   "start": "2026-11-10T08:30:00-06:00",
-   "time_known": true,
-   "status": "unknown",
-   "location": null,
-   "agenda_url": "https://clihtf.org/event/board-meeting-11/2026-11-10/",
-   "video_url": null,
-   "minutes_url": null,
-   "detail_url": "https://clihtf.org/event/board-meeting-11/2026-11-10/",
-   "needs_ai_extraction": true,
-   "item_count_total": 0,
-   "item_count_relevant": 0,
-   "first_seen_at": "2026-10-14T09:54:55.014387-05:00",
-   "last_changed_at": "2026-10-14T09:54:55.014387-05:00"
-  },
-  {
-   "id": "clihtf:319089",
-   "source_id": "clihtf",
-   "body": "CLIHTF Board of Directors",
-   "body_id": "clihtf-board",
-   "jurisdiction": "chicago",
-   "start": "2026-11-10T08:30:00-06:00",
-   "time_known": true,
-   "status": "held",
-   "location": null,
-   "agenda_url": "https://clihtf.org/event/board-meeting-11-8/",
-   "video_url": null,
-   "minutes_url": null,
-   "detail_url": "https://clihtf.org/event/board-meeting-11-8/",
-   "needs_ai_extraction": true,
-   "item_count_total": 6,
-   "item_count_relevant": 5,
-   "first_seen_at": "2026-11-06T20:48:37.894659-06:00",
-   "last_changed_at": "2026-11-10T12:40:34.213714-06:00"
-  },
   {
    "id": "cdc:2026-11-10",
    "source_id": "cdc",
@@ -699,332 +659,6 @@
   }
  ],
  "items": [
-  {
-   "id": "clihtf:319089#president-s-update",
-   "meeting_id": "clihtf:319089",
-   "source_ref": "III",
-   "title": "President’s Update",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://clihtf.org/event/board-meeting-11-8/"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": true,
-    "relevance_reason": "The Chicago Low-Income Housing Trust Fund board meeting covers rental subsidy operations, including rent increases for long-term affordability units and the 2027 budget, though this specific item is only the president's update.",
-    "summary": "The CLIHTF Board of Directors will hear the President's Update, an agenda item at its November 10 meeting. The same meeting includes votes on December 2026 MAUI rent increases and the final 2027 budget.",
-    "categories": [
-     {
-      "id": "social-housing",
-      "via": "body",
-      "detail": "CLIHTF Board of Directors"
-     }
-    ],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Chicago Low-Income Housing Trust Fund"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "f3c440b5589a028f",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-06T20:48:37.894659-06:00",
-   "last_changed_at": "2026-11-06T20:48:37.894659-06:00"
-  },
-  {
-   "id": "clihtf:319089#allocations-report",
-   "meeting_id": "clihtf:319089",
-   "source_ref": "IV",
-   "title": "Allocations Report",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://clihtf.org/event/board-meeting-11-8/"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": true,
-    "relevance_reason": "The Chicago Low-Income Housing Trust Fund board is receiving a report on its rental subsidy allocations, which fund affordable rental housing for low-income tenants.",
-    "summary": "The CLIHTF Board of Directors will receive the Allocations Committee's report, which lists an approved zero income waiver, at its November 10 meeting.",
-    "categories": [
-     {
-      "id": "social-housing",
-      "via": "body",
-      "detail": "CLIHTF Board of Directors"
-     }
-    ],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Chicago Low-Income Housing Trust Fund"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "83158af5768baba1",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-06T20:48:37.894659-06:00",
-   "last_changed_at": "2026-11-06T20:48:37.894659-06:00"
-  },
-  {
-   "id": "clihtf:319089#approved-zero-income-waiver",
-   "meeting_id": "clihtf:319089",
-   "source_ref": "IV",
-   "title": "Approved Zero Income Waiver",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://clihtf.org/event/board-meeting-11-8/"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": true,
-    "relevance_reason": "The Chicago Low-Income Housing Trust Fund board is reporting an approved zero income waiver, an action within its rental subsidy program for low-income tenants.",
-    "summary": "The CLIHTF Board of Directors' Allocations Committee reports an approved zero income waiver at the November 10, 2026 meeting. The same agenda includes a vote on MAUI rent increases and the final 2027 budget.",
-    "categories": [
-     {
-      "id": "social-housing",
-      "via": "body",
-      "detail": "CLIHTF Board of Directors"
-     },
-     {
-      "id": "housing-agenda",
-      "via": "model",
-      "detail": ""
-     }
-    ],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Chicago Low-Income Housing Trust Fund",
-     "Allocations Committee"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "daac4cba853a1356",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-06T20:48:37.894659-06:00",
-   "last_changed_at": "2026-11-06T20:48:37.894659-06:00"
-  },
-  {
-   "id": "clihtf:319089#vote-to-approve-december-2026-rent-increases-for-maui-long-term-affordab-9d2a69c",
-   "meeting_id": "clihtf:319089",
-   "source_ref": "IV",
-   "title": "Vote to approve December 2026 Rent Increases for MAUI Long-Term Affordability through Operating Support (LTOS)",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://clihtf.org/event/board-meeting-11-8/"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": true,
-    "relevance_reason": "The item is a vote by the Chicago Low-Income Housing Trust Fund board on rent increases for units supported by its MAUI Long-Term Operating Support program.",
-    "summary": "The CLIHTF Board of Directors will vote on approving December 2026 rent increases for MAUI Long-Term Affordability through Operating Support (LTOS). The Finance and Audit Committee brings the item.",
-    "categories": [
-     {
-      "id": "social-housing",
-      "via": "body",
-      "detail": "CLIHTF Board of Directors"
-     },
-     {
-      "id": "housing-agenda",
-      "via": "model",
-      "detail": ""
-     }
-    ],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Chicago Low-Income Housing Trust Fund",
-     "CLIHTF",
-     "MAUI"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "89dfbc80c8b04c49",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-06T20:48:37.894659-06:00",
-   "last_changed_at": "2026-11-06T20:48:37.894659-06:00"
-  },
-  {
-   "id": "clihtf:319089#vote-to-approve-final-2027-budget",
-   "meeting_id": "clihtf:319089",
-   "source_ref": "IV",
-   "title": "Vote to approve final 2027 Budget",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://clihtf.org/event/board-meeting-11-8/"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": true,
-    "relevance_reason": "The Chicago Low-Income Housing Trust Fund's budget governs funding for its rental subsidy programs for low-income renters.",
-    "summary": "The CLIHTF Board of Directors will vote to approve the final 2027 budget, presented by the Finance and Audit Committee. The same agenda includes a vote on December 2026 rent increases for MAUI Long-Term Affordability through Operating Support.",
-    "categories": [
-     {
-      "id": "social-housing",
-      "via": "body",
-      "detail": "CLIHTF Board of Directors"
-     },
-     {
-      "id": "housing-agenda",
-      "via": "model",
-      "detail": ""
-     }
-    ],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Chicago Low-Income Housing Trust Fund",
-     "Finance and Audit Committee"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "acfa79f42c97a418",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-06T20:48:37.894659-06:00",
-   "last_changed_at": "2026-11-06T20:48:37.894659-06:00"
-  },
-  {
-   "id": "clihtf:319089#vote-to-appoint-isabel-kennon-as-outreach-chai",
-   "meeting_id": "clihtf:319089",
-   "source_ref": "IV",
-   "title": "Vote to appoint Isabel Kennon as Outreach Chai",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://clihtf.org/event/board-meeting-11-8/"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": false,
-    "relevance_reason": "The item is an internal board personnel appointment of an outreach committee chair, which does not itself affect building, financing, regulating, or tenant rights regarding homes.",
-    "summary": "The CLIHTF Board of Directors will vote on appointing Isabel Kennon as Outreach Committee Chair at its November 10 meeting.",
-    "categories": [
-     {
-      "id": "social-housing",
-      "via": "body",
-      "detail": "CLIHTF Board of Directors"
-     }
-    ],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Chicago Low-Income Housing Trust Fund",
-     "Isabel Kennon"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "6e2fa64c4a7f9f72",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-06T20:48:37.894659-06:00",
-   "last_changed_at": "2026-11-06T20:48:37.894659-06:00"
-  },
   {
    "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#an-ordinance-concerning-the-issuance-of-city-s-second-lien-wastewater-tr-68f5a48",
    "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
@@ -13444,126 +13078,6 @@
   }
  ],
  "events": [
-  {
-   "type": "agenda_posted",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030367",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030521",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030523",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#Or2026-0028250",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#Or2026-0030662",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030647",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#Or2026-0030597",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0025471",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028741",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027372",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029414",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029363",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2024-0011145",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028742",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027091",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027096",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "agenda_posted",
-   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0029416",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030643",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030635",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#SO2026-0029411",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030617",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
-  {
-   "type": "notice_new",
-   "ref_id": "ihda:notice:9525a3d646ed",
-   "at": "2026-12-10T22:24:41.125001-06:00"
-  },
   {
    "type": "meeting_new",
    "ref_id": "elms:B5F82D34-71F5-F111-84EB-001DD80EFCF5",
