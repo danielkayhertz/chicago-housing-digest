@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:45:40.242568-06:00",
+ "generated_at": "2026-12-25T21:00:23.340266-06:00",
  "sources": [
   {
    "source_id": "cdc",
@@ -15,68 +15,48 @@
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
+   "last_success_at": "2026-12-25T21:00:23.340266-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
+   "last_success_at": "2026-12-25T21:00:23.340266-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
+   "last_success_at": "2026-12-25T21:00:23.340266-06:00",
    "status": "stale",
-   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiNrxDNVFCh92okZVAK9G'}"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiPbFeXh3EaiX1QcBG1fy'}"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
+   "last_success_at": "2026-12-25T21:00:23.340266-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
+   "last_success_at": "2026-12-25T21:00:23.340266-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
+   "last_success_at": "2026-12-25T21:00:23.340266-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiNrxQdQS6rC9B1nba9qd'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiNrxVTNhG53DMHaNcLCo'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiPbFsuMERgVUAg2TfqNY'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiPbFxiKtpvUudfkfGp9S'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-25T11:45:40.242568-06:00",
+   "last_success_at": "2026-12-25T21:00:23.340266-06:00",
    "status": "ok",
    "message": ""
   }
  ],
  "meetings": [
-  {
-   "id": "cdc:2026-11-10",
-   "source_id": "cdc",
-   "body": "Community Development Commission",
-   "body_id": "cdc",
-   "jurisdiction": "chicago",
-   "start": "2026-11-10T13:30:00-06:00",
-   "time_known": false,
-   "status": "cancelled",
-   "location": null,
-   "agenda_url": null,
-   "video_url": null,
-   "minutes_url": null,
-   "detail_url": "https://www.chicago.gov/content/city/en/depts/dcd/community-development-commission/meetings--agendas-and-video-archives.html",
-   "needs_ai_extraction": false,
-   "item_count_total": 0,
-   "item_count_relevant": 0,
-   "first_seen_at": "2026-10-14T09:54:55.014387-05:00",
-   "last_changed_at": "2026-11-09T15:26:35.571983-06:00"
-  },
   {
    "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
    "source_id": "elms-finance",
