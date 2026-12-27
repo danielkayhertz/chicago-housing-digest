@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:34:31.465058-06:00",
+ "generated_at": "2026-12-27T11:23:17.669707-06:00",
  "sources": [
   {
    "source_id": "cdc",
@@ -11,47 +11,47 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-12%27+and+EventDate+le+datetime%272027-02-24%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-13%27+and+EventDate+le+datetime%272027-02-25%27"
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-26T20:34:31.465058-06:00",
+   "last_success_at": "2026-12-27T11:23:17.669707-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-26T20:34:31.465058-06:00",
+   "last_success_at": "2026-12-27T11:23:17.669707-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-26T20:34:31.465058-06:00",
+   "last_success_at": "2026-12-27T11:23:17.669707-06:00",
    "status": "stale",
-   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiRT6BXoN7kTyisZ9qY7X'}"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiScs5xzPt8L6CqkPkuWK'}"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-26T20:34:31.465058-06:00",
+   "last_success_at": "2026-12-27T11:23:17.669707-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-26T20:34:31.465058-06:00",
+   "last_success_at": "2026-12-27T11:23:17.669707-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-26T20:34:31.465058-06:00",
+   "last_success_at": "2026-12-27T11:23:17.669707-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiRT6PJijZ5ayrzEH5ryB'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiRT6U7hJbPppAmicLyeD'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiScsHZ18hSFmvzqg5LrG'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiScsNPxifikj2ccMSXHG'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-26T20:34:31.465058-06:00",
+   "last_success_at": "2026-12-27T11:23:17.669707-06:00",
    "status": "ok",
    "message": ""
   }
