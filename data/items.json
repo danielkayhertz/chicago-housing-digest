@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:39:20.412747-06:00",
+ "generated_at": "2026-12-29T12:50:13.747423-06:00",
  "sources": [
   {
    "source_id": "cdc",
@@ -11,47 +11,47 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-14%27+and+EventDate+le+datetime%272027-02-26%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-15%27+and+EventDate+le+datetime%272027-02-27%27"
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-28T22:39:20.412747-06:00",
+   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-28T22:39:20.412747-06:00",
+   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-28T22:39:20.412747-06:00",
+   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
    "status": "stale",
-   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5: 4 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiVQE8Hiw62gjHwKGQVHe'}"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiWX78cCSub1ofi6yGg1c'}"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-28T22:39:20.412747-06:00",
+   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-28T22:39:20.412747-06:00",
+   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-28T22:39:20.412747-06:00",
+   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiVQELNkb8ciNUbmt2xnm'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiVQERKQthSLuX8rwMYin'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiWX7Nzsy79vhKHXjrfoe'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiWX7TV1K7wT8ngnGyiBU'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-28T22:39:20.412747-06:00",
+   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
    "status": "ok",
    "message": ""
   }
@@ -11676,7 +11676,7 @@
   {
    "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#O2026-0029645",
    "meeting_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
-   "source_ref": "O2026-0029645",
+   "source_ref": "SO2026-0029645",
    "title": "Fiscal Year 2027 Tax Levy",
    "attachments": [
     {
@@ -11718,7 +11718,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-17T11:13:48.049775-06:00",
-   "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
+   "last_changed_at": "2026-12-29T12:50:13.747423-06:00"
   },
   {
    "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#SO2026-0029650",
@@ -13058,16 +13058,6 @@
   }
  ],
  "events": [
-  {
-   "type": "meeting_cancelled",
-   "ref_id": "elms:B5F82D34-71F5-F111-84EB-001DD80EFCF5",
-   "at": "2026-12-15T02:40:17.395131-06:00"
-  },
-  {
-   "type": "notice_new",
-   "ref_id": "watch:doh-home:12f01e8b5ac6",
-   "at": "2026-12-15T02:40:17.395131-06:00"
-  },
   {
    "type": "meeting_new",
    "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
