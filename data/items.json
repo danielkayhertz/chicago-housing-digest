@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:50:13.747423-06:00",
+ "generated_at": "2026-12-29T21:31:37.775832-06:00",
  "sources": [
   {
    "source_id": "cdc",
@@ -15,43 +15,43 @@
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
+   "last_success_at": "2026-12-29T21:31:37.775832-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
+   "last_success_at": "2026-12-29T21:31:37.775832-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
+   "last_success_at": "2026-12-29T21:31:37.775832-06:00",
    "status": "stale",
-   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiWX78cCSub1ofi6yGg1c'}"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXCs9Ymd7dEHMghuiJEi'}"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
+   "last_success_at": "2026-12-29T21:31:37.775832-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
+   "last_success_at": "2026-12-29T21:31:37.775832-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
+   "last_success_at": "2026-12-29T21:31:37.775832-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiWX7Nzsy79vhKHXjrfoe'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiWX7TV1K7wT8ngnGyiBU'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXCsPfahhVZ4ij4LU8hN'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiXCsUbVpCpb6PPRHu4vn'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-29T12:50:13.747423-06:00",
+   "last_success_at": "2026-12-29T21:31:37.775832-06:00",
    "status": "ok",
    "message": ""
   }
@@ -11676,7 +11676,7 @@
   {
    "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#O2026-0029645",
    "meeting_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
-   "source_ref": "SO2026-0029645",
+   "source_ref": "O2026-0029645",
    "title": "Fiscal Year 2027 Tax Levy",
    "attachments": [
     {
@@ -11718,7 +11718,7 @@
     "overridden": false
    },
    "first_seen_at": "2026-12-17T11:13:48.049775-06:00",
-   "last_changed_at": "2026-12-29T12:50:13.747423-06:00"
+   "last_changed_at": "2026-12-29T21:31:37.775832-06:00"
   },
   {
    "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#SO2026-0029650",
