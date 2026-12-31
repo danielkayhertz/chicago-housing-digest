@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:27:18.300361-06:00",
+ "generated_at": "2026-12-30T21:42:44.935857-06:00",
  "sources": [
   {
    "source_id": "cdc",
@@ -16,44 +16,44 @@
   {
    "source_id": "clihtf",
    "last_success_at": "2026-12-30T12:27:18.300361-06:00",
-   "status": "ok",
-   "message": ""
+   "status": "error",
+   "message": "FetchError: None https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-12-16+00%3A00%3A00&end_date=2027-02-28+23%3A59%3A59&per_page=50&page=1 invalid JSON: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-30T12:27:18.300361-06:00",
+   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-30T12:27:18.300361-06:00",
+   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
    "status": "stale",
-   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiYP8c1KbdzNDGFXZTaQ7'}"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7VSyaSVb67K6PR3FQG'}"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-30T12:27:18.300361-06:00",
+   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-30T12:27:18.300361-06:00",
+   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-30T12:27:18.300361-06:00",
+   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiYP8qWBQbwq936kVZsf6'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiYP8vWodsm5pBxZBqyrZ'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7Vk7DHPuNvffu1jz7V'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7VpqikJo2qkEQRzxG5'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-30T12:27:18.300361-06:00",
-   "status": "ok",
-   "message": ""
+   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
+   "status": "stale",
+   "message": "watch page clihtf-quarterly looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-annual looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-landlord looks like a stub (only 58 chars of text); snapshot kept, no notices"
   }
  ],
  "meetings": [
@@ -547,15 +547,15 @@
    "time_known": true,
    "status": "scheduled",
    "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
-   "agenda_url": null,
+   "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/73c75c0f-874b-4e4d-89f3-d352db5690ff.pdf",
    "video_url": null,
    "minutes_url": null,
    "detail_url": null,
    "needs_ai_extraction": false,
-   "item_count_total": 0,
-   "item_count_relevant": 0,
+   "item_count_total": 2,
+   "item_count_relevant": 2,
    "first_seen_at": "2026-12-21T14:15:02.955703-06:00",
-   "last_changed_at": "2026-12-21T14:15:02.955703-06:00"
+   "last_changed_at": "2026-12-30T21:42:44.935857-06:00"
   },
   {
    "id": "elms:01FCA74E-13FE-F111-A2D0-001DD803894A",
@@ -607,15 +607,15 @@
    "time_known": false,
    "status": "scheduled",
    "location": null,
-   "agenda_url": null,
+   "agenda_url": "https://www.chicago.gov/content/city/en/depts/dcd/supp_info/chicago_plan_commission/January_2027_Plan_Commission_Hearing.html",
    "video_url": null,
    "minutes_url": null,
-   "detail_url": "https://www.chicago.gov/content/city/en/depts/dcd/chicago-plan-commission/meetings--agendas---video-archives.html",
+   "detail_url": "https://www.chicago.gov/content/city/en/depts/dcd/supp_info/chicago_plan_commission/January_2027_Plan_Commission_Hearing.html",
    "needs_ai_extraction": false,
-   "item_count_total": 0,
-   "item_count_relevant": 0,
+   "item_count_total": 2,
+   "item_count_relevant": 2,
    "first_seen_at": "2026-12-21T14:15:02.955703-06:00",
-   "last_changed_at": "2026-12-21T14:15:02.955703-06:00"
+   "last_changed_at": "2026-12-30T21:42:44.935857-06:00"
   },
   {
    "id": "cpc:2027-02-18",
@@ -11685,7 +11685,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiYP9fjLik5fecpc2nEcQ'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WHsB4FPnNromrz3Kd'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11859,6 +11859,188 @@
    },
    "first_seen_at": "2026-12-17T11:13:48.049775-06:00",
    "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
+  },
+  {
+   "id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A#O2026-0030775",
+   "meeting_id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A",
+   "source_ref": "O2026-0030775",
+   "title": "Designation of 440-450 N Morgan St/1004 W Hubbard St as Low Affordability Community",
+   "attachments": [
+    {
+     "label": "w27 - o30775",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/f5115e40-114f-4786-874a-8ee36492645c.pdf"
+    }
+   ],
+   "outcome": null,
+   "extraction": "structured",
+   "geography_hint": null,
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WNA8jgsKaEZ7yxQKg'}",
+    "summary": "",
+    "categories": [],
+    "geography": {
+     "address": null,
+     "ward": null,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "28a105fce81460a8",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-30T21:42:44.935857-06:00",
+   "last_changed_at": "2026-12-30T21:42:44.935857-06:00"
+  },
+  {
+   "id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A#O2026-0030543",
+   "meeting_id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A",
+   "source_ref": "O2026-0030543",
+   "title": "Designation of 2800 N Sheridan Rd as Low Affordability Community",
+   "attachments": [
+    {
+     "label": "Low Affordability Community Ordinance(201375528.1)",
+     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/matterattachmentspublic/57a9bfde-8b66-4733-b761-e7d0bbe46e2c.pdf"
+    }
+   ],
+   "outcome": null,
+   "extraction": "structured",
+   "geography_hint": null,
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WQUnV9QpEtUbfEShX'}",
+    "summary": "",
+    "categories": [],
+    "geography": {
+     "address": null,
+     "ward": null,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "19e6184abca363da",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-30T21:42:44.935857-06:00",
+   "last_changed_at": "2026-12-30T21:42:44.935857-06:00"
+  },
+  {
+   "id": "cpc:2027-01-21#item-1",
+   "meeting_id": "cpc:2027-01-21",
+   "source_ref": "Item 1",
+   "title": "A resolution proposing adoption of the South Branch Action Plan. Led by the Department of Planning and Development, the plan consolidates 25 years of planning efforts by community partners, city departments, and sister agencies along the South Branch of the Chicago River, Bubbly Creek, and the Sanitary and Ship Canal into a unified framework for implementation. The plan includes actions to improve community programming, economic development, land use, environment, urban ecology, and multimodal connectivity. These actions primarily affect the confluence of the South Branch and Bubbly Creek, with indirect impacts on the Sanitary and Ship Canal. The plan seeks to eliminate redundancies, resolve inconsistencies, and guide future riverfront and connectivity improvements through a coordinated set of goals, strategies, and implementation actions.",
+   "attachments": [],
+   "outcome": null,
+   "extraction": "structured",
+   "geography_hint": {
+    "address": null,
+    "ward": 25,
+    "community_area": null
+   },
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WRDC2pxMhcTuCZUDA'}",
+    "summary": "",
+    "categories": [
+     {
+      "id": "ahpaa",
+      "via": "body",
+      "detail": "Chicago Plan Commission"
+     }
+    ],
+    "geography": {
+     "address": null,
+     "ward": 25,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "0aa36ebffce95946",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-30T21:42:44.935857-06:00",
+   "last_changed_at": "2026-12-30T21:42:44.935857-06:00"
+  },
+  {
+   "id": "cpc:2027-01-21#item-2",
+   "meeting_id": "cpc:2027-01-21",
+   "source_ref": "Item 2",
+   "title": "A courtesy presentation of updates to the Department of Planning & Development’s Residential Infill Design Guidelines. These guidelines are a living document and reference for City-owned land sale applicants seeking to develop infill housing such as townhomes and 2- to 8-flats. The document was first presented to Plan Commission and posted to Chi Block Builder in April 2026 to coincide with a land sale application round. Since April, the Department of Planning & Development has refined the document’s content and included new sections outlining how to form a project team and create a budget for infill development proposals.",
+   "attachments": [],
+   "outcome": null,
+   "extraction": "structured",
+   "geography_hint": {
+    "address": null,
+    "ward": null,
+    "community_area": null
+   },
+   "enrichment": {
+    "status": "failed",
+    "housing_relevant": false,
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WRvMTRVNE2jSwYpJ2'}",
+    "summary": "",
+    "categories": [
+     {
+      "id": "ahpaa",
+      "via": "body",
+      "detail": "Chicago Plan Commission"
+     }
+    ],
+    "geography": {
+     "address": null,
+     "ward": null,
+     "community_area": null
+    },
+    "entities": [],
+    "figures": {
+     "units": null,
+     "affordable_units": null
+    },
+    "amount": null,
+    "amount_kind": null,
+    "zoning_from": [],
+    "zoning_to": null,
+    "important": null,
+    "source_quality": "none",
+    "model": "claude-sonnet-5-5",
+    "content_hash": "1667f18909cf5c06",
+    "overridden": false
+   },
+   "first_seen_at": "2026-12-30T21:42:44.935857-06:00",
+   "last_changed_at": "2026-12-30T21:42:44.935857-06:00"
   }
  ],
  "notices": [
@@ -13050,91 +13232,6 @@
  ],
  "events": [
   {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030367",
-   "at": "2026-12-16T14:17:48.360979-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0030643",
-   "at": "2026-12-16T14:17:48.360979-06:00"
-  },
-  {
-   "type": "meeting_new",
-   "ref_id": "ihda:ihda-board:2026-12-18",
-   "at": "2026-12-16T14:17:48.360979-06:00"
-  },
-  {
-   "type": "meeting_new",
-   "ref_id": "ihda:ihda-finance-committee:2026-12-18",
-   "at": "2026-12-16T14:17:48.360979-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0030647",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#Or2026-0030597",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0025471",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028741",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027372",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029414",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0029363",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2024-0011145",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0028742",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027091",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:E47D115D-3DE4-F111-84EA-001DD80AA3CC#O2026-0027096",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#O2026-0029416",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
-   "type": "outcome_recorded",
-   "ref_id": "elms:DE8DE804-76DF-F111-84EA-001DD80EFCF5#SO2026-0029411",
-   "at": "2026-12-16T21:15:11.239645-06:00"
-  },
-  {
    "type": "agenda_posted",
    "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
    "at": "2026-12-17T11:13:48.049775-06:00"
@@ -13193,6 +13290,36 @@
    "type": "agenda_posted",
    "ref_id": "elms:0998B4C9-E3FE-F111-A2D0-001DD803894A",
    "at": "2026-12-23T21:15:08.799651-06:00"
+  },
+  {
+   "type": "agenda_posted",
+   "ref_id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A",
+   "at": "2026-12-30T21:42:44.935857-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A#O2026-0030775",
+   "at": "2026-12-30T21:42:44.935857-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A#O2026-0030543",
+   "at": "2026-12-30T21:42:44.935857-06:00"
+  },
+  {
+   "type": "agenda_posted",
+   "ref_id": "cpc:2027-01-21",
+   "at": "2026-12-30T21:42:44.935857-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "cpc:2027-01-21#item-1",
+   "at": "2026-12-30T21:42:44.935857-06:00"
+  },
+  {
+   "type": "item_added",
+   "ref_id": "cpc:2027-01-21#item-2",
+   "at": "2026-12-30T21:42:44.935857-06:00"
   }
  ]
 }
