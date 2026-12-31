@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:42:44.935857-06:00",
+ "generated_at": "2026-12-31T12:45:35.879960-06:00",
  "sources": [
   {
    "source_id": "cdc",
@@ -11,72 +11,52 @@
    "source_id": "cha",
    "last_success_at": "2026-12-05T21:57:11.652931-06:00",
    "status": "error",
-   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-16%27+and+EventDate+le+datetime%272027-02-28%27"
+   "message": "FetchError: 403 https://webapi.legistar.com/v1/thecha/events?%24filter=EventDate+ge+datetime%272026-12-17%27+and+EventDate+le+datetime%272027-03-01%27"
   },
   {
    "source_id": "clihtf",
-   "last_success_at": "2026-12-30T12:27:18.300361-06:00",
-   "status": "error",
-   "message": "FetchError: None https://clihtf.org/wp-json/tribe/events/v1/events?start_date=2026-12-16+00%3A00%3A00&end_date=2027-02-28+23%3A59%3A59&per_page=50&page=1 invalid JSON: Expecting value: line 1 column 1 (char 0)"
+   "last_success_at": "2026-12-31T12:45:35.879960-06:00",
+   "status": "ok",
+   "message": ""
   },
   {
    "source_id": "cpc",
-   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
+   "last_success_at": "2026-12-31T12:45:35.879960-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-finance",
-   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
+   "last_success_at": "2026-12-31T12:45:35.879960-06:00",
    "status": "stale",
-   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7VSyaSVb67K6PR3FQG'}"
+   "message": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87: 2 numbered agenda entries have no record number and were skipped; elms:0998B4C9-E3FE-F111-A2D0-001DD803894A: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJLZbUpQxdTRFAagotA'}"
   },
   {
    "source_id": "elms-housing",
-   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
+   "last_success_at": "2026-12-31T12:45:35.879960-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "elms-zoning",
-   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
+   "last_success_at": "2026-12-31T12:45:35.879960-06:00",
    "status": "ok",
    "message": ""
   },
   {
    "source_id": "ihda",
-   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
+   "last_success_at": "2026-12-31T12:45:35.879960-06:00",
    "status": "stale",
-   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7Vk7DHPuNvffu1jz7V'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7VpqikJo2qkEQRzxG5'}"
+   "message": "ihda:ihda-board:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJLsCdw9EurwmF3FuqR'}; ihda:ihda-finance-committee:2026-12-18: agenda extraction failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJLx2rCRH27tyMvoFfM'}"
   },
   {
    "source_id": "watch",
-   "last_success_at": "2026-12-30T21:42:44.935857-06:00",
-   "status": "stale",
-   "message": "watch page clihtf-quarterly looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-annual looks like a stub (only 58 chars of text); snapshot kept, no notices; watch page clihtf-landlord looks like a stub (only 58 chars of text); snapshot kept, no notices"
+   "last_success_at": "2026-12-31T12:45:35.879960-06:00",
+   "status": "ok",
+   "message": ""
   }
  ],
  "meetings": [
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_id": "elms-finance",
-   "body": "City Council Committee on Finance",
-   "body_id": "D99FC72B-B0D7-EC11-A7B4-001DD804F0C4",
-   "jurisdiction": "chicago",
-   "start": "2026-11-16T10:00:00-06:00",
-   "time_known": true,
-   "status": "held",
-   "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
-   "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf",
-   "video_url": "https://vimeo.com/manage/videos/1246380267",
-   "minutes_url": null,
-   "detail_url": null,
-   "needs_ai_extraction": true,
-   "item_count_total": 11,
-   "item_count_relevant": 1,
-   "first_seen_at": "2026-10-16T20:20:13.648413-05:00",
-   "last_changed_at": "2026-11-16T15:02:20.175052-06:00"
-  },
   {
    "id": "legistar:thecha:1117",
    "source_id": "cha",
@@ -639,503 +619,6 @@
   }
  ],
  "items": [
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#an-ordinance-concerning-the-issuance-of-city-s-second-lien-wastewater-tr-68f5a48",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "1",
-   "title": "An ordinance concerning the issuance of City’s Second Lien Wastewater Transmission Revenue Bonds, Project and Refunding Series 2027.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "screened_out",
-    "housing_relevant": false,
-    "relevance_reason": "The item authorizes wastewater transmission revenue bonds, which finance sewer infrastructure rather than homes, residential units, or the rights of residents.",
-    "summary": "",
-    "categories": [],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "none",
-    "model": "claude-haiku-5-5",
-    "content_hash": "a9d8aead3c66d830",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#an-ordinance-approving-amendment-no-3-to-the-119th-and-halsted-tax-incre-30cfdd9",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "2",
-   "title": "An ordinance approving Amendment No. 3 to the 119th and Halsted Tax Increment Financing Redevelopment Plan and Project Area.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": false,
-    "relevance_reason": "The item amends a TIF redevelopment plan and project area, and the available text does not describe any housing component.",
-    "summary": "Ordinance approving Amendment No. 3 to the 119th and Halsted Tax Increment Financing Redevelopment Plan and Project Area, introduced by the Department of Planning and Development for the 9th and 21st Wards.",
-    "categories": [],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Department of Planning and Development"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "bdce939a47ed5183",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#an-ordinance-approving-amendment-no-2-to-the-119th-i-57-tax-increment-fi-f7de2d9",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "3",
-   "title": "An ordinance approving Amendment No. 2 to the 119th/I-57 Tax Increment Financing Redevelopment Plan and Project Area.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": false,
-    "relevance_reason": "The item amends a TIF redevelopment plan and the retrieved text gives no housing-specific content such as units, affordability, or residential funding.",
-    "summary": "Ordinance approving Amendment No. 2 to the 119th/I-57 Tax Increment Financing Redevelopment Plan and Project Area, covering the 19th and 21st Wards. Introduced directly by the Department of Planning and Development.",
-    "categories": [],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Department of Planning and Development"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "fc0891a5194fbe2a",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#an-ordinance-approving-amendment-no-6-to-the-47th-ashland-redevelopment-ae65f40",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "4",
-   "title": "An ordinance approving Amendment No. 6 to the 47th/Ashland Redevelopment Project Area Redevelopment Plan and Project Area.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": false,
-    "relevance_reason": "The item amends a TIF redevelopment plan and project area, and the material gives no housing-specific component such as units, affordable housing funding, or residential development.",
-    "summary": "Ordinance approving Amendment No. 6 to the 47th/Ashland Redevelopment Project Area Redevelopment Plan and Project Area, directly introduced in the Committee on Finance. It covers the 11th, 12th, 15th, 16th and 20th Wards.",
-    "categories": [],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Department of Planning and Development"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "aa46912e585c0184",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#an-ordinance-approving-amendment-no-3-to-the-47th-halsted-tax-increment-5b571d5",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "5",
-   "title": "An ordinance approving Amendment No. 3 to the 47th/Halsted Tax Increment Financing Redevelopment Plan and Project Area.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": false,
-    "relevance_reason": "The item amends a TIF redevelopment plan and project area, and the material says nothing about housing, homes, or residential uses.",
-    "summary": "An ordinance approving Amendment No. 3 to the 47th/Halsted Tax Increment Financing Redevelopment Plan and Project Area, covering the 3rd, 11th, 15th, 16th and 20th Wards. It is on the Finance Committee agenda as a Department of Planning and Development item.",
-    "categories": [],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Department of Planning and Development"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "10c19c460bfa7b57",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#an-ordinance-approving-amendment-no-1-to-the-47th-king-drive-redevelopme-a7eed5b",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "6",
-   "title": "An ordinance approving Amendment No. 1 to the 47th/King Drive Redevelopment Project Area Tax Increment Finance Program Redevelopment Plan and Project Area.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": true,
-    "relevance_reason": "A TIF plan amendment for a redevelopment area can change how city tax increment funds are used for development, including housing, though the material does not specify housing uses.",
-    "summary": "The Finance Committee would consider an ordinance approving Amendment No. 1 to the 47th/King Drive Redevelopment Project Area TIF Redevelopment Plan and Project Area, covering the 3rd, 4th and 20th Wards. The Department of Planning and Development is the sponsoring department.",
-    "categories": [
-     {
-      "id": "housing-agenda",
-      "via": "keyword",
-      "detail": "TIF"
-     }
-    ],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Department of Planning and Development"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "1ba687a9a5d866ad",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#an-ordinance-approving-amendment-no-1-to-the-87th-cottage-grove-redevelo-a1d46f6",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "7",
-   "title": "An ordinance approving Amendment No. 1 to the 87th/Cottage Grove Redevelopment Project Area Tax Increment Financing District Eligibility Study, Redevelopment Plan and Project Area.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "ok",
-    "housing_relevant": false,
-    "relevance_reason": "The item amends a TIF district plan, and the material gives no residential, affordable housing, or housing-finance content.",
-    "summary": "Ordinance approving Amendment No. 1 to the 87th/Cottage Grove Redevelopment Project Area TIF District Eligibility Study, Redevelopment Plan and Project Area, affecting the 5th, 6th and 8th Wards. Introduced directly by the Department of Planning and Development.",
-    "categories": [
-     {
-      "id": "housing-agenda",
-      "via": "keyword",
-      "detail": "TIF"
-     }
-    ],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [
-     "Department of Planning and Development"
-    ],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "full",
-    "model": "claude-sonnet-5-5",
-    "content_hash": "edceec725b9cf715",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#one-1-proposed-order-authorizing-charitable-solicitation-on-the-public-w-a5a8961",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "8",
-   "title": "One (1) proposed order authorizing Charitable Solicitation on the Public Way (Tag Day) permit:",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "screened_out",
-    "housing_relevant": false,
-    "relevance_reason": "A Tag Day charitable solicitation permit for public-way fundraising by International Rescue Committee does not bear on building, financing, regulating, or taxing homes or tenant rights.",
-    "summary": "",
-    "categories": [],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "none",
-    "model": "claude-haiku-5-5",
-    "content_hash": "f57c0c551df505fb",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#one-1-proposed-order-amending-the-charitable-solicitation-on-public-way-e3b264b",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "9",
-   "title": "One (1) proposed order amending the Charitable Solicitation on Public Way (Tag Day) permit for Plan International USA to change the end date of the permit to October 19, 2026.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "screened_out",
-    "housing_relevant": false,
-    "relevance_reason": "This item amends a charitable solicitation (tag day) permit for Plan International USA to change its end date, which has no bearing on building, financing, regulating, or taxing homes or tenants' rights.",
-    "summary": "",
-    "categories": [],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "none",
-    "model": "claude-haiku-5-5",
-    "content_hash": "b03c8446c74e62f6",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#one-1-proposed-order-authorizing-the-payment-of-various-small-claims-aga-7140ea7",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "10",
-   "title": "One (1) proposed order authorizing the payment of various small claims against the City of Chicago.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "screened_out",
-    "housing_relevant": false,
-    "relevance_reason": "Authorizing payment of various small claims against the City is a routine litigation settlement matter that does not concern building, financing, regulating, or the rights of residents in homes.",
-    "summary": "",
-    "categories": [],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "none",
-    "model": "claude-haiku-5-5",
-    "content_hash": "49d0aac08ab89a7c",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
-  {
-   "id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55#one-1-proposed-order-denying-the-payment-of-various-small-claims-against-190cfde",
-   "meeting_id": "elms:7F0B31CB-9CC9-F111-AAAE-001DD80FDA55",
-   "source_ref": "11",
-   "title": "One (1) proposed order denying the payment of various small claims against the City of Chicago.",
-   "attachments": [
-    {
-     "label": "Agenda",
-     "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/38d88799-8e78-4c02-b634-893ba4be391a.pdf"
-    }
-   ],
-   "outcome": null,
-   "extraction": "ai_extracted",
-   "geography_hint": null,
-   "enrichment": {
-    "status": "screened_out",
-    "housing_relevant": false,
-    "relevance_reason": "Item 11 concerns denying payment of various small claims against the City, which does not bear on building, financing, regulating, or taxing homes or tenants' rights.",
-    "summary": "",
-    "categories": [],
-    "geography": {
-     "address": null,
-     "ward": null,
-     "community_area": null
-    },
-    "entities": [],
-    "figures": {
-     "units": null,
-     "affordable_units": null
-    },
-    "amount": null,
-    "amount_kind": null,
-    "zoning_from": [],
-    "zoning_to": null,
-    "important": null,
-    "source_quality": "none",
-    "model": "claude-haiku-5-5",
-    "content_hash": "fcaf28ab7b61157e",
-    "overridden": false
-   },
-   "first_seen_at": "2026-11-12T12:56:29.415744-06:00",
-   "last_changed_at": "2026-11-12T12:56:29.415744-06:00"
-  },
   {
    "id": "legistar:thecha:1117#26-123",
    "meeting_id": "legistar:thecha:1117",
@@ -11685,7 +11168,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WHsB4FPnNromrz3Kd'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJMVMGFFUeyxVTHUQkW'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11778,7 +11261,7 @@
    "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0030771",
    "meeting_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
    "source_ref": "A2026-0030771",
-   "title": "Appointment of Ernest Lukasik as member of Northwest Home Equity Commission",
+   "title": "Appointment of Ernest Lukasik as member of Northwest Home Equity Commission (new document submitted and passed on floor December 29, 2026 at 9:45 AM - see A2026-0030876)",
    "attachments": [
     {
      "label": "A2026-0030771",
@@ -11791,7 +11274,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJMVv11QEgaEPMTFG2s'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11811,17 +11294,17 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "7f02d9e70a2bae7d",
+    "content_hash": "8ea3c687afdbc620",
     "overridden": false
    },
    "first_seen_at": "2026-12-17T11:13:48.049775-06:00",
-   "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
+   "last_changed_at": "2026-12-31T12:45:35.879960-06:00"
   },
   {
    "id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0028820",
    "meeting_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
    "source_ref": "A2026-0028820",
-   "title": "Appointment of Dan Jacobs as member of Northwest Home Equity Commission",
+   "title": "Appointment of Dan Jacobs as member of Northwest Home Equity Commission (new document submitted and passed on floor December 29, 2026 at 9:45 AM - see A2026-0030880)",
    "attachments": [
     {
      "label": "A2026-0028820",
@@ -11834,7 +11317,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed 3 times; not retrying until the content changes",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJMaU629LKffQ2vLMo4'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11854,11 +11337,11 @@
     "important": null,
     "source_quality": "none",
     "model": "claude-sonnet-5-5",
-    "content_hash": "3d46318f0592d3a0",
+    "content_hash": "24c4150cf203b3f6",
     "overridden": false
    },
    "first_seen_at": "2026-12-17T11:13:48.049775-06:00",
-   "last_changed_at": "2026-12-17T11:13:48.049775-06:00"
+   "last_changed_at": "2026-12-31T12:45:35.879960-06:00"
   },
   {
    "id": "elms:498CFA28-71FD-F111-A2D0-001DD803894A#O2026-0030775",
@@ -11877,7 +11360,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WNA8jgsKaEZ7yxQKg'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJMfFKrvGrzLi2DunTi'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11920,7 +11403,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WQUnV9QpEtUbfEShX'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJMkHwUP9a6v9zNNvaV'}",
     "summary": "",
     "categories": [],
     "geography": {
@@ -11962,7 +11445,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WRDC2pxMhcTuCZUDA'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJMkdHJ5FYdyvVRJJev'}",
     "summary": "",
     "categories": [
      {
@@ -12010,7 +11493,7 @@
    "enrichment": {
     "status": "failed",
     "housing_relevant": false,
-    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiZ7WRvMTRVNE2jSwYpJ2'}",
+    "relevance_reason": "enrichment failed: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiaJMkwdXJy6bFBp7nkZn'}",
     "summary": "",
     "categories": [
      {
@@ -13231,31 +12714,6 @@
   }
  ],
  "events": [
-  {
-   "type": "agenda_posted",
-   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87",
-   "at": "2026-12-17T11:13:48.049775-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#O2026-0029645",
-   "at": "2026-12-17T11:13:48.049775-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#SO2026-0029650",
-   "at": "2026-12-17T11:13:48.049775-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0030771",
-   "at": "2026-12-17T11:13:48.049775-06:00"
-  },
-  {
-   "type": "item_added",
-   "ref_id": "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0028820",
-   "at": "2026-12-17T11:13:48.049775-06:00"
-  },
   {
    "type": "meeting_new",
    "ref_id": "elms:3220B252-41FA-F111-A2CE-001DD800DBB0",
