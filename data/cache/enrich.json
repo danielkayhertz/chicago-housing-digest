@@ -1055,27 +1055,27 @@
  },
  "cpc:2027-01-21#item-1": {
   "content_hash": "0aa36ebffce95946",
-  "failed_attempts": 2
+  "failed_attempts": 3
  },
  "cpc:2027-01-21#item-2": {
   "content_hash": "1667f18909cf5c06",
-  "failed_attempts": 2
+  "failed_attempts": 3
  },
  "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0028820": {
   "content_hash": "24c4150cf203b3f6",
-  "failed_attempts": 1
+  "failed_attempts": 2
  },
  "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#A2026-0030771": {
   "content_hash": "8ea3c687afdbc620",
-  "failed_attempts": 1
+  "failed_attempts": 2
  },
  "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#O2026-0029645": {
   "content_hash": "16c2ab7514ea458b",
   "failed_attempts": 3
  },
  "elms:1B5AA8AE-94F8-F111-A2D0-001DD800CF87#SO2026-0029650": {
-  "content_hash": "5e9ba4868d7eec98",
-  "failed_attempts": 3
+  "content_hash": "45fed2bc4d8281b8",
+  "failed_attempts": 1
  },
  "elms:3FC06450-8AB7-F111-AAAC-001DD80AA3CC#O2026-0025391": {
   "amount": null,
@@ -2697,11 +2697,11 @@
  },
  "elms:498CFA28-71FD-F111-A2D0-001DD803894A#O2026-0030543": {
   "content_hash": "19e6184abca363da",
-  "failed_attempts": 2
+  "failed_attempts": 3
  },
  "elms:498CFA28-71FD-F111-A2D0-001DD803894A#O2026-0030775": {
   "content_hash": "28a105fce81460a8",
-  "failed_attempts": 2
+  "failed_attempts": 3
  },
  "elms:4C6D0E57-8EB7-F111-AAAC-001DD80AA3CC#A2026-0027377": {
   "amount": null,
